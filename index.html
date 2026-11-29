@@ -778,18 +778,54 @@ h1{font-size:52px!important}
 .mp-lb.on+.mp-x{display:flex}
 </style>
 <style id="tradeHelp">.th{display:flex;flex-direction:column;gap:22px;align-items:stretch}.th-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}@media(max-width:720px){.th-g{grid-template-columns:minmax(0,1fr)}}</style>
-<style id="trialCss">
-.trial{width:100%;min-height:62px;display:flex;align-items:center;justify-content:center;background:transparent;color:#14603F;border:2px solid #1A6E49;border-radius:999px;font:inherit;font-size:19px;font-weight:600;letter-spacing:-.2px;cursor:pointer;margin-top:12px;text-decoration:none;box-sizing:border-box}
-@media(min-width:960px){.trial{min-height:52px!important}}
-.trial:active{transform:scale(.99)}
-#trialNote{margin-top:10px;text-align:center}
-html.tB .trial{color:#9AF5CB;border-color:#9AF5CB}
-html.tB #trialNote{color:#9AF5CB}
-.th-line{margin:0 auto 18px;text-align:center;font-size:19px;line-height:1.4;font-weight:600;color:#14603F}
-html.tB .th-line{color:#9AF5CB}
-</style>
 <script>(function(){try{var q=new URLSearchParams(location.search),o=q.get('owner');if(o==='1')localStorage.setItem('ffig_owner','1');if(o==='0')localStorage.removeItem('ffig_owner');window.ffOwner=localStorage.getItem('ffig_owner')==='1'||navigator.standalone===true||(window.matchMedia&&matchMedia('(display-mode: standalone)').matches);if(o!==null){q.delete('owner');var r=q.toString();history.replaceState(null,'',location.pathname+(r?'?'+r:'')+location.hash);}}catch(e){window.ffOwner=false;}})();</script>
-</head>
+<style id="redesign">
+.pitch{max-width:340px!important;font-size:17px!important;line-height:1.45;margin:0 0 6px!important;color:#14603F}
+.nums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;width:100%;max-width:420px;margin:4px 0 10px}
+.nums>div{display:flex;flex-direction:column;align-items:center;gap:3px;padding:12px 6px;background:rgba(255,255,255,.72);border:1px solid rgba(26,110,73,.22);border-radius:16px}
+.nums b{font-size:19px;line-height:1.1;color:#14603F;letter-spacing:-.3px}
+.nums span{font-size:12px;line-height:1.25;color:#1F5A42}
+.nums b{display:flex;align-items:center;justify-content:center;gap:4px}.vb{width:18px;height:18px;flex:none}
+.nums.strip{margin:14px 0 6px}
+.chk{list-style:none;margin:2px 0 12px;padding:0;display:flex;flex-direction:column;gap:10px;text-align:left;max-width:360px;width:100%}
+.chk li{position:relative;padding-left:34px;font-size:16px;line-height:1.4;color:#14603F;font-weight:500}
+.chk li::before{content:"";position:absolute;left:0;top:1px;width:22px;height:22px;border-radius:50%;background:#1A6E49 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/14px no-repeat}
+.chk.big{margin:0 auto;max-width:520px;gap:14px}.chk.big li{font-size:18px}
+#get .feat-in{padding-bottom:28px}
+.again{background:#B4E9CE;padding:40px max(16px,env(safe-area-inset-left,0px));text-align:center}
+.again-in{max-width:420px;margin:0 auto;display:flex;flex-direction:column;align-items:center;gap:12px}
+.again h2{margin:0;font-size:28px;color:#14603F}.again p{margin:0;font-size:18px;color:#1F5A42}
+.again .pay{width:100%}
+@media(max-width:959px){.mq-list{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding:2px 2px 14px;margin:0 -16px;padding-left:16px;padding-right:16px;-webkit-overflow-scrolling:touch}.mq-b{flex:0 0 84%;scroll-snap-align:center}.mq-list::-webkit-scrollbar{display:none}}
+html.tB .nums>div{background:rgba(255,255,255,.06);border-color:rgba(154,245,203,.3)}
+html.tB .nums b,html.tB .chk li,html.tB .pitch,html.tB .again h2{color:#9AF5CB}
+html.tB .nums span,html.tB .again p{color:#C9D3DD}
+html.tB .again{background:#0B0F14}
+html.tB .rule{background:#0E141C}
+html.tB .rule h2,html.tB .rule .lead,html.tB .rule .rule-end,html.tB .steps li{color:#9AF5CB}
+html.tB .rule p{color:#D9DFE8}
+html.tB .steps .key{color:#D9DFE8;background:rgba(154,245,203,.08);border-left-color:#9AF5CB}
+html.tB .steps .key.soft{background:none;border-left:0}
+html.tB .steps li::before{background:#9AF5CB;color:#0B0F14}
+html.tB .steps li:last-child{border-top-color:rgba(154,245,203,.3)}
+
+
+.rule{background:#F3FBF6;padding:44px max(16px,env(safe-area-inset-left,0px))}
+.rule-in{max-width:560px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+.rule h2{margin:0;text-align:center;font-size:28px;line-height:1.15;color:#14603F;text-wrap:balance}
+.rule p{margin:0;font-size:17px;line-height:1.55;color:#1F5A42}
+.steps{list-style:none;counter-reset:st;margin:6px 0 2px;padding:0;display:flex;flex-direction:column;gap:10px}
+.steps li{counter-increment:st;position:relative;padding-left:40px;font-size:17px;line-height:1.4;color:#14603F;font-weight:600;min-height:28px}
+.steps li::before{content:counter(st);position:absolute;left:0;top:-1px;width:28px;height:28px;border-radius:50%;background:#1A6E49;color:#fff;font-size:15px;display:flex;align-items:center;justify-content:center}
+.joinTop{width:100%;max-width:420px;margin:6px 0 10px}
+.formhero{min-height:0!important}
+.rule .lead{font-weight:700;color:#14603F;margin-top:4px}
+.steps .key{display:block;margin-top:6px;font-style:italic;font-weight:500;font-size:15px;line-height:1.45;color:#1F5A42;background:rgba(26,110,73,.1);border-left:3px solid #1A6E49;padding:8px 10px;border-radius:0 8px 8px 0}
+.steps .key.soft{background:none;border-left:0;padding:0;margin-top:4px}
+.steps li:last-child{padding-left:0;margin-top:6px;padding-top:12px;border-top:1px solid rgba(26,110,73,.25)}
+.steps li:last-child::before{display:none}
+.rule .rule-end{text-align:center;font-weight:600;color:#14603F}
+</style></head>
 <body>
 
 <div class="vc c" id="vc" hidden><div class="vc-n"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><span id="vcN"></span></div><div class="vc-s" id="vcS"></div></div>
@@ -802,12 +838,12 @@ html.tB .th-line{color:#9AF5CB}
 
 <div class="brand">Fam &amp; Friends Trading</div>
 
-<div class="mid">
-<h1><span>Trade with a</span><span>plan, every</span><span>trading day</span></h1>
-<p class="sub">Pre-market and intraday levels on SPY, QQQ, DIA, and IWM.</p>
-<div class="mq-wrap"><div class="mq-ph">Member profits</div><div class="mq-list"><figure class="mq-b"><div class="mq-big">+134.68%</div><div class="mq-lab">Portfolio, today</div><div class="mq-body"><img class="mp-shot" src="img/mp-bb-portfolio-a4cde70814.jpg" width="520" height="862" alt="Robinhood portfolio showing 875.86 dollars, up 502.65 dollars today" decoding="async"></div><div class="mq-who"><img src="img/mp-av-bb-918cf75be8.jpg" width="36" height="36" alt=""><b>BBNYC1</b><span>Robinhood</span></div></figure><figure class="mq-b"><div class="mq-multi"><div><small>NVDA</small><b>+$825.00</b></div><div><small>IWM</small><b>+$210.00</b></div><div><small>QQQ</small><b>+$395.00</b></div></div><div class="mq-lab">Sold puts, Nov 19 and 20</div><div class="mq-body"><img class="mp-shot" src="img/mp-bb-history-eb658c1031.jpg" width="520" height="891" alt="Robinhood history with sold puts and a note that most trades this week took 30 minutes" decoding="async"></div><div class="mq-who"><img src="img/mp-av-bb-918cf75be8.jpg" width="36" height="36" alt=""><b>BBNYC1</b><span>11/20/26</span></div></figure><figure class="mq-b"><div class="mq-big">+127.36%</div><div class="mq-lab">Total return, Jan 30 to Jul 29</div><div class="mq-body"><img class="mp-shot" src="img/mp-return-c227f4cd82.jpg" width="900" height="408" alt="Cumulative rate of return chart, total return 127.36 percent" loading="lazy" decoding="async"></div><div class="mq-who"><img src="img/mp-av-zaius-a394e7ab69.jpg" width="36" height="36" alt=""><b>Dr_Zaius</b><span>7/30/26</span></div><p class="mq-cap">It is possible if you put your mind to it, and you surround yourself with the right people.</p></figure><figure class="mq-b"><div class="mq-big">+$2,107.32</div><div class="mq-lab">Cumulative P&amp;L, ASTS</div><div class="mq-body"><img class="mp-shot" src="img/mp-webull-c39262a5df.jpg" width="560" height="863" alt="Webull cumulative profit and loss card, plus 2,107.32 dollars" loading="lazy" decoding="async"></div><div class="mq-who"><img src="img/mp-av-radar-9fe9e645ef.jpg" width="36" height="36" alt=""><b>Radar Contact</b><span>7/10/26</span></div><p class="mq-cap">ASTS was a day trade after all. $2,100 profit into the weekend.</p></figure><figure class="mq-b"><div class="mq-big">+$120.00</div><div class="mq-lab">Realized profit, QQQ put</div><div class="mq-body"><div class="mq-pair"><img class="mp-shot" src="img/mp-rh-buy-2b7476a42d.jpg" width="480" height="662" alt="Robinhood buy order for a QQQ put" loading="lazy" decoding="async"><img class="mp-shot" src="img/mp-rh-sell-a78a14aaac.jpg" width="480" height="750" alt="Robinhood sell order for a QQQ put, realized profit 120 dollars" loading="lazy" decoding="async"></div></div><div class="mq-who"><img src="img/mp-av-sbroomy-2c196754ce.jpg" width="36" height="36" alt=""><b>SBroomy519</b><span>7/2/26</span></div></figure><figure class="mq-b"><div class="mq-big">2/2</div><div class="mq-lab">Win streak</div><div class="mq-body"><img class="mp-shot" src="img/mp-sqqq-9b55658f5d.jpg" width="1000" height="140" alt="SQQQ.TO buy and sell order table" loading="lazy" decoding="async"></div><div class="mq-who"><img src="img/mp-av-zaius-a394e7ab69.jpg" width="36" height="36" alt=""><b>Dr_Zaius</b><span>2/12/26</span></div><p class="mq-cap">Current win streak is 2/2. All possible by taking information that @RicoElite has shared and critically looking at how I play.</p></figure></div></div>
+<div class="mid"><h1><span>Trade with a</span><span>plan, every</span><span>trading day</span></h1>
+<div class="nums" role="list"><div role="listitem"><b>2020</b><span>Posting levels publicly since</span></div><div role="listitem"><b>4 indices</b><span>SPY, QQQ, DIA, and IWM</span></div></div><ul class="chk"><li>A pre-market plan every trading morning</li><li>Live updates as price moves from level to level</li><li>Help with a trade you are planning or already in</li></ul><button class="pay joinTop" type="button" onclick="var f=document.getElementById('formView');if(f)f.scrollIntoView({behavior:'smooth',block:'start'})">Join Full Access</button><div class="mq-wrap"><div class="mq-ph">Member profits</div><div class="mq-list"><figure class="mq-b"><div class="mq-big">+134.68%</div><div class="mq-lab">Portfolio, today</div><div class="mq-body"><img class="mp-shot" src="img/mp-bb-portfolio-a4cde70814.jpg" width="520" height="862" alt="Robinhood portfolio showing 875.86 dollars, up 502.65 dollars today" decoding="async"></div><div class="mq-who"><img src="img/mp-av-bb-918cf75be8.jpg" width="36" height="36" alt=""><b>BBNYC1</b><span>Robinhood</span></div></figure><figure class="mq-b"><div class="mq-multi"><div><small>NVDA</small><b>+$825.00</b></div><div><small>IWM</small><b>+$210.00</b></div><div><small>QQQ</small><b>+$395.00</b></div></div><div class="mq-lab">Sold puts, Nov 19 and 20</div><div class="mq-body"><img class="mp-shot" src="img/mp-bb-history-eb658c1031.jpg" width="520" height="891" alt="Robinhood history with sold puts and a note that most trades this week took 30 minutes" decoding="async"></div><div class="mq-who"><img src="img/mp-av-bb-918cf75be8.jpg" width="36" height="36" alt=""><b>BBNYC1</b><span>11/20/26</span></div></figure><figure class="mq-b"><div class="mq-big">+127.36%</div><div class="mq-lab">Total return, Jan 30 to Jul 29</div><div class="mq-body"><img class="mp-shot" src="img/mp-return-c227f4cd82.jpg" width="900" height="408" alt="Cumulative rate of return chart, total return 127.36 percent" loading="lazy" decoding="async"></div><div class="mq-who"><img src="img/mp-av-zaius-a394e7ab69.jpg" width="36" height="36" alt=""><b>Dr_Zaius</b><span>7/30/26</span></div><p class="mq-cap">It is possible if you put your mind to it, and you surround yourself with the right people.</p></figure><figure class="mq-b"><div class="mq-big">+$2,107.32</div><div class="mq-lab">Cumulative P&amp;L, ASTS</div><div class="mq-body"><img class="mp-shot" src="img/mp-webull-c39262a5df.jpg" width="560" height="863" alt="Webull cumulative profit and loss card, plus 2,107.32 dollars" loading="lazy" decoding="async"></div><div class="mq-who"><img src="img/mp-av-radar-9fe9e645ef.jpg" width="36" height="36" alt=""><b>Radar Contact</b><span>7/10/26</span></div><p class="mq-cap">ASTS was a day trade after all. $2,100 profit into the weekend.</p></figure><figure class="mq-b"><div class="mq-big">+$120.00</div><div class="mq-lab">Realized profit, QQQ put</div><div class="mq-body"><div class="mq-pair"><img class="mp-shot" src="img/mp-rh-buy-2b7476a42d.jpg" width="480" height="662" alt="Robinhood buy order for a QQQ put" loading="lazy" decoding="async"><img class="mp-shot" src="img/mp-rh-sell-a78a14aaac.jpg" width="480" height="750" alt="Robinhood sell order for a QQQ put, realized profit 120 dollars" loading="lazy" decoding="async"></div></div><div class="mq-who"><img src="img/mp-av-sbroomy-2c196754ce.jpg" width="36" height="36" alt=""><b>SBroomy519</b><span>7/2/26</span></div></figure><figure class="mq-b"><div class="mq-big">2/2</div><div class="mq-lab">Win streak</div><div class="mq-body"><img class="mp-shot" src="img/mp-sqqq-9b55658f5d.jpg" width="1000" height="140" alt="SQQQ.TO buy and sell order table" loading="lazy" decoding="async"></div><div class="mq-who"><img src="img/mp-av-zaius-a394e7ab69.jpg" width="36" height="36" alt=""><b>Dr_Zaius</b><span>2/12/26</span></div><p class="mq-cap">Current win streak is 2/2. All possible by taking information that @RicoElite has shared and critically looking at how I play.</p></figure></div></div>
 
-<!-- the form -->
+</div>
+</div>
+</header><section class="rule" id="rule"><div class="rule-in"><h2>The part most traders skip</h2><p>After a win, adrenaline is high and you want to keep winning. After a loss, you want to make it back. Either way, you trade too soon.</p><p>After a win, you are risking the profit you just made. After a loss, you are risking more money with no profit behind it.</p><p>Taking one to three days off between trades gives you a clear view of the market. After years of trial and error, I found that this is what leads to consistency.</p><p class="lead">This is the system I follow.</p><ol class="steps"><li>Move a set percentage of each profit into a savings account.<em class="key">(This is the most important step. On the days you are tempted to go heavy, you cannot do that with money that is not in your account.)</em></li><li>Log the trade.</li><li>Wait one to three days.<em class="key soft">(Let your adrenaline settle. Use this time to find the next setup that meets your criteria.)</em></li><li>Repeat.</li><li>If you never withdraw your profit, you are not making money. You are watching it go up and down.</li></ol><p class="rule-end">This is my method and not financial advice. The full system is in the education channel.</p></div></section><header class="hero formhero"><div class="glows"><i class="glow g1"></i><i class="glow g2"></i><i class="glow g3"></i></div><div class="hero-in"><div class="mid"><!-- the form -->
 <div id="formView" class="mid" style="flex-grow:0;padding:0;gap:14px">
 <div class="stack" id="who" data-mode="type">
 <label class="cap" for="name">Discord username</label>
@@ -848,9 +884,6 @@ html.tB .th-line{color:#9AF5CB}
 </div>
 <div id="payNote" class="note" role="status" hidden></div>
 </div>
-<button id="trialBtn" class="trial" type="button">Start free trial</button>
-<a id="trialOpen" class="trial" href="https://discord.com/channels/@me" target="_blank" rel="noopener" hidden>Open Discord</a>
-<div id="trialNote" class="note" role="status" hidden></div>
 <button class="cue" id="cue" type="button"><span>See what's included</span><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
 </div>
 </div>
@@ -876,9 +909,7 @@ html.tB .th-line{color:#9AF5CB}
 </div>
 </div>
 
-</div>
-</div>
-</header>
+</div></div></header>
 
 <section class="feat kC">
 <div class="fg"><i class="glow a"></i><i class="glow b"></i><i class="glow c"></i></div>
@@ -887,7 +918,7 @@ html.tB .th-line{color:#9AF5CB}
 
 <div class="feat-body">
 <div class="fbs">
-<div class="th rv" id="f-help"><p class="th-line">Try it free for 3 days before you pay.</p><div class="th-g"><div class="wc"><span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M9 11h6M9 14h4"/></svg></span><h3>Trade Assistance</h3><p>Ask me about a trade you are planning or already in. You get an answer from a real person, who looks at the levels with you.</p></div><div class="wc"><span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M4 19h16"/><path d="M7 15l4-4 3 3 5-6"/></svg></span><h3>Trade Review</h3><p>Show me a trade that did not work. We go through it together to find what went wrong. Then you know what to do differently next time.</p></div></div></div>
+<div class="th rv" id="f-help"><div class="th-g"><div class="wc"><span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M9 11h6M9 14h4"/></svg></span><h3>Trade Assistance</h3><p>Ask me about a trade you are planning or already in. You get an answer from a real person, who looks at the levels with you.</p></div><div class="wc"><span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M4 19h16"/><path d="M7 15l4-4 3 3 5-6"/></svg></span><h3>Trade Review</h3><p>Show me a trade that did not work. We go through it together to find what went wrong. Then you know what to do differently next time.</p></div></div></div>
 <article class="fb" id="f-pre" data-f="pre">
 <div class="bt rv"><div class="wc">
 <span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18h16M7 18a5 5 0 0 1 10 0M12 5v3M5.2 9.2l2 2M18.8 9.2l-2 2"/></svg></span><h3>Pre-Market Plan, every trading morning</h3>
@@ -1000,9 +1031,9 @@ html.tB .th-line{color:#9AF5CB}
 </div>
 </section>
 
-<section class="faq" id="faq"><div class="faq-in rv"><h2>Frequently asked questions</h2><div class="qs"><div class="qa"><button class="q" type="button" aria-expanded="false"><span>Do you send buy and sell alerts?</span><i class="pl"></i></button><div class="an"><div class="an-in"><p>No. You get the levels and the plan. Every morning the update says where price must hold, what it must clear, and what to do if it does or doesn't. During the day, each update says whether a level was defended, cleared, reclaimed, or lost. You choose your own entries, so you know why you are in every trade.</p></div></div></div><div class="qa"><button class="q" type="button" aria-expanded="false"><span>How do I pay?</span><i class="pl"></i></button><div class="an"><div class="an-in"><p>You can pay with Cash App or PayPal. Enter your Discord username,<span class="chp"> choose a plan,</span> tap Pay now, and pick Cash App or PayPal. Your page then shows Waiting for confirmation until your payment is confirmed.</p></div></div></div><div class="qa"><button class="q" type="button" aria-expanded="false"><span>I'm new to trading. Can I follow along?</span><i class="pl"></i></button><div class="an"><div class="an-in"><p>We welcome traders of all levels of experience.</p></div></div></div><div class="qa"><button class="q" type="button" aria-expanded="false"><span>How soon do I get access?</span><i class="pl"></i></button><div class="an"><div class="an-in"><p>An invite is sent as soon as your payment is confirmed. You must join with the same Discord account you entered, within 24 hours of receiving the invite. Full access starts once you join.</p></div></div></div><div class="qa"><button class="q" type="button" aria-expanded="false"><span>How do I cancel?</span><i class="pl"></i></button><div class="an"><div class="an-in"><p>Reach out to me by DM.</p></div></div></div><div class="qa"><button class="q" type="button" aria-expanded="false"><span>How do I renew?</span><i class="pl"></i></button><div class="an"><div class="an-in"><p>Three days before your plan ends, the bot sends you a DM with a link to pay again. Two days after your plan ends, Full Access is removed if you have not paid again.</p></div></div></div><div class="qa"><button class="q" type="button" aria-expanded="false"><span>Do you offer refunds?</span><i class="pl"></i></button><div class="an"><div class="an-in"><p>All sales are final. Access is digital and given as soon as your payment is confirmed, so we do not offer refunds. Please read this page fully before you pay.</p></div></div></div><div class="qa"><button class="q" type="button" aria-expanded="false"><span>Do I need a Discord account?</span><i class="pl"></i></button><div class="an"><div class="an-in"><p>Yes. You must have a Discord account to join. Discord is free on iPhone, Android, and desktop.</p></div></div></div><div class="qa"><button class="q" type="button" aria-expanded="false"><span>Who do I contact if something goes wrong?</span><i class="pl"></i></button><div class="an"><div class="an-in"><p>Use the chat on this page, or DM me in the server.</p></div></div></div></div></div></section>
+<section class="faq" id="faq"><div class="faq-in rv"><h2>Frequently asked questions</h2><div class="qs"><div class="qa"><button class="q" type="button" aria-expanded="false"><span>Do you send buy and sell alerts?</span><i class="pl"></i></button><div class="an"><div class="an-in"><p>No, we do not offer buy and sell alerts.</p></div></div></div><div class="qa"><button class="q" type="button" aria-expanded="false"><span>Will this make me profitable?</span><i class="pl"></i></button><div class="an"><div class="an-in"><p>No one can promise profits, and I won&#39;t. What I provide is the structure that helped me trade with more consistency: a plan every morning, live updates at the levels, and help with your trades. The system I follow is in the education channel. Trading involves risk, and this is not financial advice.</p></div></div></div><div class="qa"><button class="q" type="button" aria-expanded="false"><span>How do I pay?</span><i class="pl"></i></button><div class="an"><div class="an-in"><p>You can pay with Cash App or PayPal. Enter your Discord username,<span class="chp"> choose a plan,</span> tap Pay now, and pick Cash App or PayPal. Your page then shows Waiting for confirmation until your payment is confirmed.</p></div></div></div><div class="qa"><button class="q" type="button" aria-expanded="false"><span>I'm new to trading. Can I follow along?</span><i class="pl"></i></button><div class="an"><div class="an-in"><p>We welcome traders of all levels of experience.</p></div></div></div><div class="qa"><button class="q" type="button" aria-expanded="false"><span>How soon do I get access?</span><i class="pl"></i></button><div class="an"><div class="an-in"><p>An invite is sent as soon as your payment is confirmed. You must join with the same Discord account you entered, within 24 hours of receiving the invite. Full access starts once you join.</p></div></div></div><div class="qa"><button class="q" type="button" aria-expanded="false"><span>How do I cancel?</span><i class="pl"></i></button><div class="an"><div class="an-in"><p>Reach out to me by DM.</p></div></div></div><div class="qa"><button class="q" type="button" aria-expanded="false"><span>How do I renew?</span><i class="pl"></i></button><div class="an"><div class="an-in"><p>Three days before your plan ends, the bot sends you a DM with a link to pay again. Two days after your plan ends, Full Access is removed if you have not paid again.</p></div></div></div><div class="qa"><button class="q" type="button" aria-expanded="false"><span>Do you offer refunds?</span><i class="pl"></i></button><div class="an"><div class="an-in"><p>All sales are final. Access is digital and given as soon as your payment is confirmed, so we do not offer refunds. Please read this page fully before you pay.</p></div></div></div><div class="qa"><button class="q" type="button" aria-expanded="false"><span>Do I need a Discord account?</span><i class="pl"></i></button><div class="an"><div class="an-in"><p>Yes. You must have a Discord account to join. Discord is free on iPhone, Android, and desktop.</p></div></div></div><div class="qa"><button class="q" type="button" aria-expanded="false"><span>Who do I contact if something goes wrong?</span><i class="pl"></i></button><div class="an"><div class="an-in"><p>Use the chat on this page, or DM me in the server.</p></div></div></div></div></div></section>
 
-<footer class="fine">
+<section class="again"><div class="again-in"><h2>Join Full Access</h2><button class="pay" type="button" onclick="var f=document.getElementById('formView');if(f)f.scrollIntoView({behavior:'smooth',block:'start'})">Join now</button></div></section><footer class="fine">
 <div class="fine-in">
 <div class="t">Disclaimer</div>
 <p>Fam &amp; Friends Trading is for educational and informational purposes only. Nothing on this page, in our Discord server, or in any content we share is financial, investment, legal, or tax advice. Nothing here is a recommendation or an offer to buy or sell any security or other financial product. We are not registered investment advisors or broker-dealers.</p>
@@ -1207,28 +1238,6 @@ html.tB .th-line{color:#9AF5CB}
     setStatus('Discord login did not work. Type your username instead.', '#9B1C1C', '#D98A8A');
   }
 
-  // ---------- free trial ----------
-  var TRIAL_MSG = {
-    young: "A free trial needs a Discord account that is at least 1 year old. Your account is newer, so we can't start a trial.",
-    used: 'You already used your free trial.',
-    err: "We couldn't confirm your Discord account. Please try again.",
-    ok: 'Your free trial has started. Tap below to open Discord.'
-  };
-  $('trialBtn').addEventListener('click', function () {
-    location.href = API + '/api/trial/start' + (testKey ? '?test=' + encodeURIComponent(testKey) : '');
-  });
-  var trialBack = params.get('trial');
-  if (trialBack && TRIAL_MSG[trialBack]) {
-    history.replaceState(null, '', location.pathname + (testKey ? '?test=' + encodeURIComponent(testKey) : ''));
-    $('trialNote').textContent = TRIAL_MSG[trialBack];
-    $('trialNote').hidden = false;
-    if (trialBack === 'ok') {
-      $('trialBtn').hidden = true;
-      $('trialOpen').hidden = false;
-    }
-    setTimeout(function () { $('trialNote').scrollIntoView({ block: 'center' }); }, 300);
-  }
-
   // ---------- paying ----------
   var payBtn = $('pay');
   function testMode() { return !!testKey; }
@@ -1402,7 +1411,6 @@ html.tB .th-line{color:#9AF5CB}
       testOn = !!c.test;
       configLoaded = true;
       guildId = c.guildId || '';
-      $('trialOpen').href = 'https://discord.com/channels/' + (guildId || '@me');
       sale = !!c.sale;
       $('loginBlock').hidden = !loginEnabled || verified;
       render();
