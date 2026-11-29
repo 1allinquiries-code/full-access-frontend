@@ -788,6 +788,7 @@ html.tB #trialNote{color:#9AF5CB}
 .th-line{margin:0 auto 18px;text-align:center;font-size:19px;line-height:1.4;font-weight:600;color:#14603F}
 html.tB .th-line{color:#9AF5CB}
 </style>
+<script>(function(){try{var q=new URLSearchParams(location.search),o=q.get('owner');if(o==='1')localStorage.setItem('ffig_owner','1');if(o==='0')localStorage.removeItem('ffig_owner');window.ffOwner=localStorage.getItem('ffig_owner')==='1'||navigator.standalone===true||(window.matchMedia&&matchMedia('(display-mode: standalone)').matches);if(o!==null){q.delete('owner');var r=q.toString();history.replaceState(null,'',location.pathname+(r?'?'+r:'')+location.hash);}}catch(e){window.ffOwner=false;}})();</script>
 </head>
 <body>
 
@@ -1620,7 +1621,7 @@ fetch(A+'/api/config').then(function(r){return r.json();}).then(function(c){
   if(c&&c.views)show(c.views);
 }).catch(function(){}).then(function(){
   var done=false;try{done=sessionStorage.getItem('ffig_hit')==='1';}catch(e){}
-  if(done)return;
+  if(done||window.ffOwner)return;
   return fetch(A+'/api/hit',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:vid()})}).then(function(r){return r.json();}).then(function(v){show(v);try{sessionStorage.setItem('ffig_hit','1');}catch(e){}});
 }).catch(function(){});
 })();
@@ -1636,7 +1637,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
 })();</script>
 <script>(function(){
 /* Visitor steps for the owner's Funnel tab. Anonymous: a random id, no names. */
-var q=new URLSearchParams(location.search);if(q.get('test'))return;
+var q=new URLSearchParams(location.search);if(q.get('test')||window.ffOwner)return;
 var A=(window.FFIG&&window.FFIG.API)||'';if(!A)return;
 function vid(){var id='';try{id=localStorage.getItem('ffig_vid')||'';}catch(e){}
  if(!/^[A-Za-z0-9_-]{16,40}$/.test(id)){var a=new Uint8Array(18);if(window.crypto&&crypto.getRandomValues)crypto.getRandomValues(a);else for(var i=0;i<18;i++)a[i]=Math.floor(Math.random()*256);
