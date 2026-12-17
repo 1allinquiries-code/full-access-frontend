@@ -883,25 +883,485 @@ html.tB .mbtn::after{color:#9AF5CB}
 html.tB .mbtn.hot{border-color:#9AF5CB}
 @keyframes rowglow{0%,100%{box-shadow:0 0 6px 0 rgba(46,155,104,.35)}50%{box-shadow:0 0 22px 6px rgba(46,155,104,.8)}}
 @media (prefers-reduced-motion:reduce){.mbtn.hot{animation:none;box-shadow:0 0 14px 3px rgba(46,155,104,.6)}}
-</style></head>
+</style>
+<style id="mockupCss">
+#cv{--c0:#07110d;--c1:#0c1a14;--c2:#10231b;--c3:#1d3a2d;--c4:#e9f5ee;--c5:#98b5a5;--c6:#3ddc97;--c7:#1f9d68;--c8:#04130c;--c9:#4ae8a6;--c10:#27b277;--c11:#3ddc9780;--c12:#07110dd9;--c13:#14402e;--c14:#3ddc9726;--c15:#0a1a13;--c16:#c6ddd0;--c17:#000;--c18:#14161c;--c19:#dfe2ea;--c20:#fff;--c21:#5865f2;--c22:#8b90a0;--c23:#9fb0ff;--c24:#5865f233;--c25:#c9dcd0;--c26:#0b1c15;--c27:#3ddc9740;--c28:#6f8c7c;--c29:#000e;--c30:#17503a;--c31:#0e271d;--c32:#2a7a58;--c33:#b6d6c4;--c34:#ff8d7a;--c35:#2a1612;--c36:#133f2d;--c37:#0c2018;--c38:#3a1d19;--c39:#1b1110;--c40:#6b3028;--c41:#ffffff12;--c42:#ffffff1f;--c43:#dfeee5;--c44:#3ddc9755;--c45:#7a6a1f;--c46:#1d1a0b;--c47:#ffd60a;--c48:#1a1500;--c49:#3ddc9760;--c50:#07110df2;--c51:#1e1f22;--c52:#000a;--c53:#3a3c42;--c54:#3ddc9700;--c55:#1f6a4c;--c56:#3ddc9738;--c57:#6ff0b8;--c58:#06150f;--c59:#7ff0bf;--c60:#2fbf84;--c61:#3ddc9712;--c62:#3ddc9730;--c63:#3ddc9733;--c64:#c9cbd0;--c65:#7e8087;--c66:#e4e5e8;--c67:#8a8c92;--c68:#bfc1c6;--c69:#0006;--c70:#ffffff8c;--c71:#000c;--c72:#050506;--c73:#202226;--c74:#101114;--c75:#0d0d0f;--c76:#ffffff24;--c77:#fff0;--c78:#d8d9dc;--c79:#7a7c82;--c80:rgba(61,220,151,.35);--c81:rgba(10,12,16,.88);--c82:rgba(255,255,255,.6);--c83:rgba(255,255,255,.9);--c84:rgba(255,255,255,.65);--c85:rgba(255,255,255,.7);--c86:rgba(0,0,0,.88);--c87:rgba(255,255,255,.4);--c88:rgba(0,0,0,.7);--c89:#ffb02000;--c90:#7a5a1c;--c91:#ffb02038;--c92:#ffb02080;--c93:#ffc04d}
+html.tB:not(.tG) #cv{--c0:#0b0d12;--c1:#11131a;--c2:#161922;--c3:#242a38;--c4:#ebedf3;--c5:#98a0b5;--c6:#3ddc97;--c7:#1f9d68;--c8:#0b0d11;--c9:#4ae8a6;--c10:#27b277;--c11:rgba(61,220,151,0.502);--c12:rgba(11,13,18,0.851);--c13:#232836;--c14:rgba(61,220,151,0.149);--c15:#101319;--c16:#c7cddc;--c17:#000000;--c18:#14161c;--c19:#dfe2ea;--c20:#ffffff;--c21:#5865f2;--c22:#8b90a0;--c23:#9fb0ff;--c24:rgba(88,101,242,0.200);--c25:#c9cedc;--c26:#11141b;--c27:rgba(61,220,151,0.251);--c28:#6f8c7c;--c29:rgba(0,0,0,0.933);--c30:#2a3142;--c31:#171a23;--c32:#3c455d;--c33:#b9c0d3;--c34:#ff8d7a;--c35:#2a1612;--c36:#222735;--c37:#13161e;--c38:#3a1d19;--c39:#1b1110;--c40:#6b3028;--c41:rgba(255,255,255,0.071);--c42:rgba(255,255,255,0.122);--c43:#e1e4ec;--c44:rgba(61,220,151,0.333);--c45:#7a6a1f;--c46:#1d1a0b;--c47:#ffd60a;--c48:#1a1500;--c49:rgba(61,220,151,0.376);--c50:rgba(11,13,18,0.949);--c51:#1e1f22;--c52:rgba(0,0,0,0.667);--c53:#3a3c42;--c54:rgba(61,220,151,0.000);--c55:#374057;--c56:rgba(61,220,151,0.220);--c57:#6ff0b8;--c58:#0d0e14;--c59:#7ff0bf;--c60:#2fbf84;--c61:rgba(61,220,151,0.071);--c62:rgba(61,220,151,0.188);--c63:rgba(61,220,151,0.200);--c64:#c9cbd0;--c65:#7e8087;--c66:#e4e5e8;--c67:#8a8c92;--c68:#bfc1c6;--c69:rgba(0,0,0,0.400);--c70:rgba(255,255,255,0.549);--c71:rgba(0,0,0,0.800);--c72:#050506;--c73:#202226;--c74:#101114;--c75:#0d0d0f;--c76:rgba(255,255,255,0.141);--c77:rgba(255,255,255,0.000);--c78:#d8d9dc;--c79:#7a7c82;--c80:rgba(61,220,151,0.350);--c81:rgba(10,12,16,0.880);--c82:rgba(255,255,255,0.600);--c83:rgba(255,255,255,0.900);--c84:rgba(255,255,255,0.650);--c85:rgba(255,255,255,0.700);--c86:rgba(0,0,0,0.880);--c87:rgba(255,255,255,0.400);--c88:rgba(0,0,0,0.700);--c89:rgba(255,176,32,0.000);--c90:#7a5a1c;--c91:rgba(255,176,32,0.220);--c92:rgba(255,176,32,0.502);--c93:#ffc04d}
+html:not(.tB) #cv{--c0:#eef8f4;--c1:#e5f3ed;--c2:#dcefe7;--c3:#c5e2d5;--c4:#0a160f;--c5:#4a6757;--c6:#1a8f5c;--c7:#135e3e;--c8:#eef9f4;--c9:#15a368;--c10:#176b47;--c11:rgba(26,143,92,0.502);--c12:rgba(238,248,244,0.851);--c13:#c2e8d8;--c14:rgba(26,143,92,0.149);--c15:#e5f5ee;--c16:#22392c;--c17:#000000;--c18:#14161c;--c19:#dfe2ea;--c20:#ffffff;--c21:#5865f2;--c22:#8b90a0;--c23:#9fb0ff;--c24:rgba(88,101,242,0.200);--c25:#23362a;--c26:#e3f4ed;--c27:rgba(26,143,92,0.251);--c28:#6f8c7c;--c29:rgba(0,0,0,0.933);--c30:#b4e3d1;--c31:#d9f0e7;--c32:#88d2b3;--c33:#294937;--c34:#ff8d7a;--c35:#2a1612;--c36:#c4e8d9;--c37:#dff3eb;--c38:#3a1d19;--c39:#1b1110;--c40:#6b3028;--c41:rgba(255,255,255,0.071);--c42:rgba(255,255,255,0.122);--c43:#112017;--c44:rgba(26,143,92,0.333);--c45:#7a6a1f;--c46:#1d1a0b;--c47:#ffd60a;--c48:#1a1500;--c49:rgba(26,143,92,0.376);--c50:rgba(238,248,244,0.949);--c51:#1e1f22;--c52:rgba(0,0,0,0.667);--c53:#3a3c42;--c54:rgba(26,143,92,0.000);--c55:#9cd9c1;--c56:rgba(26,143,92,0.220);--c57:#14bf75;--c58:#ebf8f3;--c59:#17c57a;--c60:#1c734f;--c61:rgba(26,143,92,0.071);--c62:rgba(26,143,92,0.188);--c63:rgba(26,143,92,0.200);--c64:#c9cbd0;--c65:#7e8087;--c66:#e4e5e8;--c67:#8a8c92;--c68:#bfc1c6;--c69:rgba(0,0,0,0.400);--c70:rgba(255,255,255,0.549);--c71:rgba(0,0,0,0.800);--c72:#050506;--c73:#202226;--c74:#101114;--c75:#0d0d0f;--c76:rgba(255,255,255,0.141);--c77:rgba(255,255,255,0.000);--c78:#d8d9dc;--c79:#7a7c82;--c80:rgba(26,143,92,0.350);--c81:rgba(10,12,16,0.880);--c82:rgba(255,255,255,0.600);--c83:rgba(255,255,255,0.900);--c84:rgba(255,255,255,0.650);--c85:rgba(255,255,255,0.700);--c86:rgba(0,0,0,0.880);--c87:rgba(255,255,255,0.400);--c88:rgba(0,0,0,0.700);--c89:rgba(255,176,32,0.000);--c90:#7a5a1c;--c91:rgba(255,176,32,0.220);--c92:rgba(255,176,32,0.502);--c93:#ffc04d}
+#cv{--bg:var(--c0);--bg2:var(--c1);--card:var(--c2);--line:var(--c3);--fg:var(--c4);--mut:var(--c5);--ac:var(--c6);--ac2:var(--c7);--ink:var(--c8)}
+:where(#cv) *{box-sizing:border-box;margin:0}
+#cv{background:var(--bg);color:var(--fg);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+:where(#cv) .m-w{max-width:1080px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left))}
+:where(#cv) .m-h1,:where(#cv) h2,:where(#cv) h3{line-height:1.1;letter-spacing:-.02em;text-wrap:balance}
+:where(#cv) .m-mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+:where(#cv) .m-btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:999px;background:linear-gradient(180deg,var(--c9),var(--c10));color:var(--ink);font:700 18px/1 -apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif;padding:19px 34px;cursor:pointer;box-shadow:0 10px 30px -8px var(--c11);text-decoration:none}
+:where(#cv) .m-btn:active{transform:scale(.98)}
+:where(#cv) .m-top{position:sticky;top:0;z-index:20;background:var(--c12);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
+:where(#cv) .m-top .m-w{display:flex;align-items:center;justify-content:space-between;height:60px}
+:where(#cv) .m-top b{font-size:16px;letter-spacing:-.01em}
+:where(#cv) .m-top .m-btn{padding:11px 20px;font-size:15px}
+:where(#cv) .m-hero{position:relative;padding:64px 0 56px;text-align:center;background:radial-gradient(60% 50% at 50% 0,var(--c13) 0,transparent 70%)}
+:where(#cv) .m-eyebrow{display:inline-block;font-size:14px;font-weight:700;letter-spacing:0;text-transform:none;color:var(--ac);border:1px solid var(--line);border-radius:999px;padding:6px 14px;margin-bottom:18px}
+:where(#cv) .m-hero .m-h1{font-size:clamp(40px,8vw,76px);font-weight:800}
+:where(#cv) .m-hero .m-h1 em{font-style:normal;color:var(--ac)}
+:where(#cv) .m-hero p.m-sub{color:var(--mut);max-width:560px;margin:22px auto 30px;font-size:19px}
+:where(#cv) .m-story{padding:30px 0 70px}
+:where(#cv) .m-story h2{font-size:clamp(28px,5vw,40px);text-align:center;margin-bottom:44px}
+:where(#cv) .m-rail{position:relative;max-width:760px;margin:0 auto;padding-left:0}
+:where(#cv) .m-step{display:grid;grid-template-columns:120px 1fr;gap:0 22px;position:relative;padding-bottom:42px}
+:where(#cv) .m-step:before{content:"";position:absolute;left:142px;top:12px;bottom:-4px;width:2px;background:linear-gradient(var(--ac),var(--line))}
+:where(#cv) .m-step:last-child:before{display:none}
+:where(#cv) .m-step .m-t{font:700 14px/1.3 ui-monospace,Menlo,monospace;color:var(--ac);text-align:right;padding-top:5px;letter-spacing:.02em;white-space:nowrap}
+:where(#cv) .m-step .m-b{position:relative;padding-left:26px;min-width:0}
+:where(#cv) .m-step .m-b:before{content:"";position:absolute;left:-7px;top:8px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--ac);box-sizing:border-box}
+:where(#cv) .m-step.m-hit .m-b:before{background:var(--ac);box-shadow:0 0 0 6px var(--c14)}
+:where(#cv) .m-step p{font-size:20px;line-height:1.45}
+:where(#cv) .m-q{margin-top:14px;border-left:3px solid var(--ac);background:var(--card);border-radius:0 14px 14px 0;padding:16px 18px;font-style:italic;font-size:19px}
+:where(#cv) .m-shot{margin-top:16px;width:min(240px,100%);aspect-ratio:9/16;border:2px dashed var(--ac2);border-radius:22px;display:grid;place-items:center;text-align:center;padding:18px;color:var(--ac);font-weight:600;font-size:15px;background:var(--c15)}
+:where(#cv) .m-cpi{max-width:760px;margin:6px auto 0;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center}
+:where(#cv) .m-cpi .m-t{font:700 13px ui-monospace,Menlo,monospace;color:var(--ac);letter-spacing:.1em;text-transform:uppercase;margin-bottom:6px}
+:where(#cv) .m-cpi p{font-size:21px}
+:where(#cv) .m-cpi .m-shot{margin:0;width:150px}
+:where(#cv) .m-after{text-align:center;margin-top:44px}
+:where(#cv) .m-after p{color:var(--mut);margin-top:16px}
+:where(#cv) .m-sec{padding:76px 0;border-top:1px solid var(--line)}
+:where(#cv) .m-sec>.m-w>h2{font-size:clamp(30px,5vw,46px);text-align:center;margin-bottom:12px}
+:where(#cv) .m-sec>.m-w>p.m-lede{text-align:center;color:var(--mut);margin:0 auto 40px;max-width:560px}
+:where(#cv) .m-bento{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+:where(#cv) .m-card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:26px;display:flex;flex-direction:column;gap:12px;overflow:hidden;min-width:0}
+:where(#cv) .m-card h3{font-size:23px}
+:where(#cv) .m-card p{color:var(--mut);font-size:16px}
+:where(#cv) .m-card .m-ex{font-size:14px;color:var(--c16);background:var(--c15);border-radius:14px;padding:14px;line-height:1.5}
+:where(#cv) .m-c3{grid-column:span 3}
+:where(#cv) .m-c2{grid-column:span 2}
+:where(#cv) .m-c4{grid-column:span 4}
+:where(#cv) .m-c6{grid-column:span 6}
+:where(#cv) .m-card.m-pic{flex-direction:row;gap:22px;align-items:flex-end}
+:where(#cv) .m-card.m-pic>div:not(.m-ph){flex:1;min-width:0;display:flex;flex-direction:column;gap:12px;align-self:flex-start}
+:where(#cv) .m-ph{width:170px;flex:none;border-radius:22px 22px 0 0;border:6px solid var(--c17);border-bottom:0;overflow:hidden;margin-bottom:-26px;background:var(--c17);max-height:300px}
+:where(#cv) .m-ph img{display:block;width:100%}
+:where(#cv) .m-tag{font:600 12px ui-monospace,Menlo,monospace;color:var(--ac);letter-spacing:.1em;text-transform:uppercase}
+:where(#cv) .m-day{max-width:720px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+:where(#cv) .m-msg{background:var(--c18);border-radius:18px;padding:16px 18px;color:var(--c19);font-size:15.5px}
+:where(#cv) .m-msg .m-h{display:flex;align-items:center;gap:10px;margin-bottom:8px;font-size:15px}
+:where(#cv) .m-msg .m-h img{width:34px;height:34px;border-radius:50%}
+:where(#cv) .m-msg .m-h b{color:var(--c20)}
+:where(#cv) .m-msg .m-h i{font-style:normal;font-size:11px;background:var(--c21);color:var(--c20);border-radius:4px;padding:2px 6px}
+:where(#cv) .m-msg .m-h span{color:var(--c22);font-size:13px}
+:where(#cv) .m-msg p+p{margin-top:8px}
+:where(#cv) .m-msg .m-m{color:var(--c23);background:var(--c24);border-radius:4px;padding:0 3px}
+:where(#cv) .m-rule{max-width:760px;margin:0 auto}
+:where(#cv) .m-rule p{color:var(--c25);margin-bottom:16px;font-size:18px}
+:where(#cv) .m-rule .m-lead{color:var(--ac);font-weight:700;font-size:21px;margin-top:26px}
+:where(#cv) .m-rule ol{list-style:none;counter-reset:n;display:grid;gap:12px;margin:14px 0 22px;padding:0}
+:where(#cv) .m-rule li{counter-increment:n;position:relative;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 18px 18px 64px;font-size:18px}
+:where(#cv) .m-rule li:before{content:counter(n);position:absolute;left:18px;top:16px;width:32px;height:32px;border-radius:50%;background:var(--ac);color:var(--ink);font-weight:800;display:grid;place-items:center}
+:where(#cv) .m-rule li em{display:block;font-style:normal;color:var(--mut);font-size:15.5px;margin-top:6px}
+:where(#cv) .m-rule .m-end{font-size:15px;color:var(--mut)}
+:where(#cv) .m-pay{max-width:520px;margin:0 auto;background:linear-gradient(180deg,var(--card),var(--c26));border:1px solid var(--line);border-radius:28px;padding:28px;display:grid;gap:16px;box-shadow:0 30px 80px -30px var(--c27)}
+:where(#cv) .m-pay label{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+:where(#cv) .m-pay input{width:100%;background:var(--c0);border:1px solid var(--line);border-radius:14px;color:var(--fg);font:inherit;padding:16px}
+:where(#cv) .m-pay .m-hint{font-size:14px;color:var(--mut);margin-top:-6px}
+:where(#cv) .m-tg{display:grid;grid-template-columns:1fr 1fr;background:var(--c0);border-radius:999px;padding:5px;border:1px solid var(--line)}
+:where(#cv) .m-tg button{border:0;background:none;color:var(--mut);font:600 16px -apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif;padding:12px;border-radius:999px;cursor:pointer}
+:where(#cv) .m-tg button[aria-pressed=true]{background:var(--ac);color:var(--ink)}
+:where(#cv) .m-tg small{font-weight:700}
+:where(#cv) .m-price{text-align:center}
+:where(#cv) .m-price b{font-size:44px;letter-spacing:-.03em}
+:where(#cv) .m-price span{color:var(--mut)}
+:where(#cv) .m-price s{color:var(--mut);margin-right:8px}
+:where(#cv) .m-price .m-sv{color:var(--ac);font-size:15px;margin-top:2px}
+:where(#cv) .m-pay .m-btn{width:100%}
+:where(#cv) .m-chk{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;color:var(--mut);font-size:15px}
+:where(#cv) .m-chk span:before{content:"✓ ";color:var(--ac)}
+:where(#cv) .m-vr{max-width:640px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;text-align:center}
+:where(#cv) .m-vr a{display:inline-block;color:var(--ac);font-weight:700;margin-bottom:8px}
+:where(#cv) .m-vr p{color:var(--mut)}
+:where(#cv) .m-faq{max-width:760px;margin:0 auto;display:grid;gap:10px}
+:where(#cv) .m-faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:0 20px}
+:where(#cv) .m-faq summary{cursor:pointer;list-style:none;padding:18px 0;font-weight:600;font-size:17px;display:flex;justify-content:space-between;gap:14px}
+:where(#cv) .m-faq summary::-webkit-details-marker{display:none}
+:where(#cv) .m-faq summary:after{content:"+";color:var(--ac);font-size:24px;line-height:1}
+:where(#cv) .m-faq details[open] summary:after{content:"–"}
+:where(#cv) .m-faq details p{color:var(--mut);padding-bottom:18px;font-size:16px}
+:where(#cv) footer{border-top:1px solid var(--line);padding:40px 0 60px;color:var(--c28);font-size:13px}
+:where(#cv) footer p+p{margin-top:10px}
+:where(#cv) footer .m-t{font-weight:700;color:var(--mut);margin-bottom:8px}
+:where(#cv) .m-fin{padding:80px 0;text-align:center;background:radial-gradient(50% 70% at 50% 100%,var(--c13) 0,transparent 70%)}
+:where(#cv) .m-fin h2{font-size:clamp(32px,6vw,52px);margin-bottom:26px}
+@media(max-width:760px){:where(#cv) .m-step{grid-template-columns:1fr;padding-bottom:36px}
+:where(#cv) .m-step:before{left:8px;top:34px}
+:where(#cv) .m-step .m-t{text-align:left;padding:0 0 4px 26px;order:0}
+:where(#cv) .m-step .m-b{padding-left:26px}
+:where(#cv) .m-step .m-b:before{left:1px;top:8px}
+:where(#cv) .m-step .m-t{position:relative}
+:where(#cv) .m-c3,:where(#cv) .m-c2,:where(#cv) .m-c4{grid-column:span 6}
+:where(#cv) .m-card.m-pic{flex-direction:column;align-items:stretch}
+:where(#cv) .m-card.m-pic>div:not(.m-ph){flex:none}
+:where(#cv) .m-ph{align-self:center;margin-top:6px}
+:where(#cv) .m-cpi{grid-template-columns:1fr}
+:where(#cv) .m-cpi .m-shot{width:min(200px,100%)}
+:where(#cv) .m-hero{padding-top:44px}}
+:where(#cv) .m-hero .m-nums{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin:0 auto 30px}
+:where(#cv) .m-hero .m-nums div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 20px;min-width:150px}
+:where(#cv) .m-hero .m-nums b{display:block;font-size:26px;color:var(--ac);letter-spacing:-.02em}
+:where(#cv) .m-hero .m-nums span{font-size:13px;color:var(--mut)}
+:where(#cv) .m-chk2{list-style:none;padding:0;margin:0 auto 30px;display:grid;gap:10px;max-width:440px;text-align:left}
+:where(#cv) .m-chk2 li{position:relative;padding-left:34px;font-size:18px;color:var(--fg)}
+:where(#cv) .m-chk2 li:before{content:"✓";position:absolute;left:0;top:1px;width:24px;height:24px;border-radius:50%;background:var(--ac);color:var(--ink);font-weight:800;font-size:14px;display:grid;place-items:center}
+:where(#cv) .m-hero .m-eyebrow+.m-h1{margin-bottom:26px}
+:where(#cv) .m-sub-eyebrow{text-align:center;text-wrap:balance;color:var(--ac);font:700 13px ui-monospace,Menlo,monospace;letter-spacing:.08em;max-width:420px;margin-inline:auto;text-transform:uppercase;margin-bottom:12px}
+:where(#cv) .m-story h2.m-st{font-size:clamp(28px,5vw,44px);margin-bottom:34px;max-width:760px;margin-inline:auto}
+:where(#cv) .m-part{text-align:center;margin:8px 0 18px}
+:where(#cv) .m-part span{display:inline-block;font:700 13px ui-monospace,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);background:var(--ac);border-radius:999px;padding:7px 16px}
+:where(#cv) .m-intro.m-idea{margin:6px auto 48px}
+:where(#cv) .m-intro.m-idea p{color:var(--fg);font-weight:600}
+:where(#cv) .m-rail+.m-intro{margin-top:0}
+:where(#cv) .m-intro{max-width:600px;margin:0 auto 44px;text-align:center}
+:where(#cv) .m-intro p{font-size:19px;color:var(--c25)}
+:where(#cv) .m-intro p+p{margin-top:12px}
+:where(#cv) .m-shots{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px;max-width:520px}
+:where(#cv) .m-shots.m-one{grid-template-columns:1fr;max-width:320px}
+:where(#cv) .m-shots.m-one.m-wide{max-width:460px;margin-inline:auto}
+:where(#cv) .m-shots img{width:100%;height:auto;display:block;border-radius:16px;border:1px solid var(--line);cursor:zoom-in;background:var(--c17)}
+:where(#cv) .m-cpi{display:block;text-align:center}
+:where(#cv) .m-cpi .m-tt2{font:700 13px ui-monospace,Menlo,monospace;color:var(--ac);letter-spacing:.1em;text-transform:uppercase;margin-bottom:6px}
+:where(#cv) .m-lb{position:fixed;inset:0;z-index:60;background:var(--c29);display:none;align-items:center;justify-content:center;padding:16px;cursor:zoom-out}
+:where(#cv) .m-lb.m-on{display:flex}
+:where(#cv) .m-lb img{max-width:100%;max-height:100%;border-radius:12px}
+:where(#cv) .m-card{text-align:center;align-items:center}
+:where(#cv) .m-card.m-pic{flex-direction:column;align-items:center;gap:14px}
+:where(#cv) .m-card.m-pic>div:not(.m-ph){flex:none;align-items:center;align-self:center}
+:where(#cv) .m-rule{text-align:center}
+:where(#cv) .m-sys{margin:44px auto 0;max-width:860px;text-align:center}
+:where(#cv) .m-sys h3{font-size:clamp(26px,4.5vw,36px);color:var(--ac);margin-bottom:28px}
+:where(#cv) .m-sys .m-n{position:absolute;top:14px;left:16px;width:30px;height:30px;border-radius:50%;background:var(--ac);color:var(--ink);font-weight:800;display:grid;place-items:center;font-size:15px}
+:where(#cv) .m-sys .m-ic{color:var(--ac);display:grid;place-items:center;margin-bottom:12px}
+:where(#cv) .m-s1{position:relative;padding:32px 26px;border-radius:28px;background:linear-gradient(145deg,var(--c30),var(--c31) 70%);border:1px solid var(--c32);box-shadow:0 30px 70px -30px var(--c11)}
+:where(#cv) .m-s1 p{font-size:clamp(21px,3.4vw,27px);font-weight:700;line-height:1.3;max-width:560px;margin:0 auto 12px;color:var(--fg)}
+:where(#cv) .m-s1 em{display:block;font-style:normal;color:var(--c33);font-size:16px;max-width:560px;margin:0 auto}
+:where(#cv) .m-flow{height:34px;display:grid;place-items:center}
+:where(#cv) .m-flow .m-arr{width:2px;height:100%;background:linear-gradient(var(--ac),transparent)}
+:where(#cv) .m-s2{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;position:relative}
+:where(#cv) .m-mini{position:relative;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:34px 18px 22px}
+:where(#cv) .m-mini p{font-size:19px;font-weight:700;color:var(--fg);margin-bottom:8px}
+:where(#cv) .m-mini em{display:block;font-style:normal;color:var(--mut);font-size:15px}
+:where(#cv) .m-days{display:flex;gap:8px;justify-content:center;margin-top:14px}
+:where(#cv) .m-days i{width:34px;height:8px;border-radius:99px;background:var(--ac)}
+:where(#cv) .m-days i:nth-child(2){opacity:.65}
+:where(#cv) .m-days i:nth-child(3){opacity:.35}
+:where(#cv) .m-s5{margin-top:18px;border:1px dashed var(--ac2);border-radius:24px;padding:26px 22px;color:var(--c34);background:var(--c35)}
+:where(#cv) .m-s5 svg{width:100%;max-width:340px;height:60px;display:block;margin:0 auto 14px}
+:where(#cv) .m-s5 p{color:var(--fg);font-size:19px;font-weight:600;max-width:520px;margin:0 auto}
+:where(#cv) .m-sec p.m-end{text-align:center;color:var(--mut);font-size:15px;margin:30px auto 0;max-width:640px}
+:where(#cv) .m-jb{max-width:480px;margin:0 auto;background:linear-gradient(180deg,var(--card),var(--c26));border:1px solid var(--line);border-radius:28px;padding:30px 26px;box-shadow:0 30px 80px -30px var(--c27);text-align:center}
+:where(#cv) .m-jb .m-v{display:grid;gap:16px}
+:where(#cv) .m-jb [hidden]{display:none!important}
+:where(#cv) .m-jb h3{font-size:24px}
+:where(#cv) .m-jb p{color:var(--mut)}
+:where(#cv) .m-jb .m-deal .m-lab{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+:where(#cv) .m-jb .m-deal .m-amt b{font-size:56px;letter-spacing:-.03em;margin-right:8px}
+:where(#cv) .m-jb .m-deal .m-amt span{color:var(--mut)}
+:where(#cv) .m-jb .m-deal .m-sm{color:var(--ac);font-size:15px;margin-top:2px}
+:where(#cv) .m-jb .m-price b{font-size:52px;letter-spacing:-.03em}
+:where(#cv) .m-jb .m-price span{color:var(--mut)}
+:where(#cv) .m-jb .m-price .m-sv{color:var(--ac);font-size:15px}
+:where(#cv) .m-jb .m-btn{width:100%}
+:where(#cv) .m-jb .m-menu{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+:where(#cv) .m-alt{border:1px solid var(--ac2);background:var(--c15);color:var(--fg);font:700 17px -apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif;border-radius:16px;padding:17px;cursor:pointer}
+:where(#cv) .m-lk{background:none;border:0;color:var(--ac);font:600 15px -apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif;cursor:pointer;text-decoration:underline;padding:4px}
+:where(#cv) .m-jb input{width:100%;background:var(--c0);border:1px solid var(--line);border-radius:14px;color:var(--fg);font:inherit;padding:16px;text-align:center}
+:where(#cv) .m-jb .m-hint{font-size:14px;margin-top:-6px}
+:where(#cv) .m-dots{display:flex;gap:8px;justify-content:center}
+:where(#cv) .m-dots span{width:10px;height:10px;border-radius:50%;background:var(--ac);animation:m-b 1s infinite}
+:where(#cv) .m-dots span:nth-child(2){animation-delay:.15s}
+:where(#cv) .m-dots span:nth-child(3){animation-delay:.3s}
+@keyframes m-b{50%{opacity:.25}}
+:where(#cv) .m-tick{width:56px;height:56px;border-radius:50%;background:var(--ac);color:var(--ink);font-size:30px;font-weight:800;display:grid;place-items:center;margin:0 auto}
+:where(#cv) .m-opt{padding:40px 0;border-top:1px solid var(--line)}
+:where(#cv) .m-opt .m-lab{text-align:center;margin-bottom:8px;font:700 13px ui-monospace,Menlo,monospace;letter-spacing:.14em;color:var(--ac);text-transform:uppercase}
+:where(#cv) .m-opt .m-d{text-align:center;color:var(--mut);max-width:520px;margin:0 auto 26px}
+:where(#cv) .m-demo{text-align:center;margin-top:16px}
+:where(#cv) .m-demo button{background:none;border:1px dashed var(--line);color:var(--mut);border-radius:10px;padding:8px 12px;font:13px -apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif;cursor:pointer}
+:where(#cv) .m-duo{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:860px;margin:0 auto}
+:where(#cv) .m-wl{border-radius:26px;padding:28px 24px;display:flex;flex-direction:column;gap:14px;align-items:center;text-align:center;border:1px solid var(--line)}
+:where(#cv) .m-wl.m-win{background:linear-gradient(160deg,var(--c36),var(--c37) 75%);border-color:var(--c32);color:var(--ac)}
+:where(#cv) .m-wl.m-loss{background:linear-gradient(160deg,var(--c38),var(--c39) 75%);border-color:var(--c40);color:var(--c34)}
+:where(#cv) .m-wl .m-wi{width:68px;height:68px;border-radius:50%;display:grid;place-items:center;background:var(--c41)}
+:where(#cv) .m-wl p{color:var(--fg);font-size:21px;font-weight:700;line-height:1.3}
+:where(#cv) .m-wl p.m-rk{font-size:17px;font-weight:500;color:var(--c25);border-top:1px solid var(--c42);padding-top:14px;margin-top:2px}
+:where(#cv) .m-merge{display:flex;align-items:center;gap:14px;max-width:860px;margin:22px auto}
+:where(#cv) .m-merge i{flex:1;height:2px;background:linear-gradient(90deg,transparent,var(--ac))}
+:where(#cv) .m-merge i:last-child{background:linear-gradient(270deg,transparent,var(--ac))}
+:where(#cv) .m-merge p{font-size:clamp(22px,3.6vw,30px);font-weight:800;letter-spacing:-.01em;text-align:center;text-wrap:balance}
+:where(#cv) .m-rest{max-width:860px;margin:0 auto;display:grid;grid-template-columns:1fr;justify-items:center;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:26px;padding:26px 28px;text-align:center}
+:where(#cv) .m-rest .m-cal{color:var(--ac)}
+:where(#cv) .m-rest p{font-size:19px;color:var(--c43);margin:0}
+:where(#cv) .m-rest mark{background:linear-gradient(transparent 55%,var(--c44) 55%);color:var(--fg);font-weight:700}
+:where(#cv) .m-cpi h3{font-size:28px;margin-bottom:20px}
+:where(#cv) .m-idx{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0 auto 22px;max-width:640px}
+:where(#cv) .m-ix{border-radius:16px;padding:14px 10px;border:1px solid var(--line);background:var(--c15)}
+:where(#cv) .m-ix b{display:block;font-size:20px}
+:where(#cv) .m-ix span{display:block;font-size:13px;line-height:1.3;margin-top:6px;color:var(--mut)}
+:where(#cv) .m-ix.m-f{border-color:var(--c45);background:var(--c46)}
+:where(#cv) .m-ix.m-f b{color:var(--c47)}
+:where(#cv) .m-ix.m-n{border-color:var(--c40);background:var(--c39)}
+:where(#cv) .m-ix.m-n b{color:var(--c34)}
+:where(#cv) .m-read{display:grid;gap:10px;max-width:640px;margin:0 auto 22px;text-align:left}
+:where(#cv) .m-rw{background:var(--c15);border:1px solid var(--line);border-left:3px solid var(--ac);border-radius:14px;padding:14px 18px}
+:where(#cv) .m-rw em{display:block;font:700 12px ui-monospace,Menlo,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--ac);font-style:normal;margin-bottom:6px}
+:where(#cv) .m-rw p{font-size:17px;color:var(--c43)}
+@media(max-width:760px){:where(#cv) .m-duo{grid-template-columns:1fr}
+:where(#cv) .m-idx{grid-template-columns:1fr 1fr}
+:where(#cv) .m-rest{grid-template-columns:1fr;text-align:center;justify-items:center}}
+:where(#cv) .m-tabs{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:0 auto 34px;max-width:860px}
+:where(#cv) .m-tb{background:var(--card);border:1px solid var(--line);color:var(--mut);border-radius:18px;padding:12px 18px;font:600 15px -apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif;cursor:pointer;text-align:center;display:flex;flex-direction:column;gap:2px;align-items:center}
+:where(#cv) .m-tb small{font:700 11px ui-monospace,Menlo,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--ac)}
+:where(#cv) .m-tb.m-on{background:var(--ac);color:var(--ink);border-color:var(--ac)}
+:where(#cv) .m-tb.m-on small{color:var(--ink)}
+:where(#cv) .m-tb.m-past{justify-content:center}
+:where(#cv) .m-pn{display:none}
+:where(#cv) .m-pn.m-on{display:block}
+:where(#cv) .m-dtag{text-align:center;font:700 13px ui-monospace,Menlo,monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--ac);margin-bottom:10px}
+:where(#cv) .m-ph3{max-width:520px;margin:20px auto 40px;border:2px dashed var(--ac2);border-radius:22px;padding:34px 20px;text-align:center;color:var(--ac);font-weight:600}
+:where(#cv) .m-accs{padding:56px 0 20px}
+:where(#cv) .m-accs .m-w{display:grid;gap:14px;max-width:860px}
+:where(#cv) .m-acb{width:100%;display:flex;align-items:center;justify-content:space-between;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px 24px;color:var(--fg);font:700 clamp(19px,3.2vw,24px) -apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif;cursor:pointer;text-align:center}
+:where(#cv) .m-acb span{flex:1}
+:where(#cv) .m-acb i{width:12px;height:12px;border-right:3px solid var(--ac);border-bottom:3px solid var(--ac);transform:rotate(45deg);margin-top:-5px;transition:transform .2s}
+:where(#cv) .m-acb[aria-expanded=true] i{transform:rotate(-135deg);margin-top:5px}
+:where(#cv) .m-acb[aria-expanded=true]{border-color:var(--ac2)}
+:where(#cv) .m-accbody{padding:34px 0 10px}
+:where(#cv) .m-accbody .m-bento{max-width:1080px}
+:where(#cv) .m-accbody>h2{display:none}
+@media(max-width:760px){:where(#cv) .m-s2{grid-template-columns:1fr}
+:where(#cv) .m-shots{grid-template-columns:1fr 1fr}
+:where(#cv) .m-s1{padding:30px 18px}}
+#cv .m-top{position:static}
+:where(#cv) .m-obn{background:var(--c47);color:var(--c48);padding:16px 0}
+:where(#cv) .m-obn .m-w{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}
+:where(#cv) .m-obn b{font-size:20px}
+:where(#cv) .m-obn span{font-size:14px}
+:where(#cv) .m-latest{padding:10px 0 50px;text-align:center}
+:where(#cv) .m-ltag{display:inline-block;font:700 13px ui-monospace,Menlo,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);background:var(--ac);border-radius:999px;padding:7px 16px;margin-bottom:14px}
+:where(#cv) .m-lsub{max-width:560px;margin:0 auto 22px;color:var(--c25);font-size:18px}
+:where(#cv) .m-lcard{max-width:460px;margin:0 auto}
+:where(#cv) .m-lcard img{width:100%;height:auto;display:block;border-radius:18px;border:1px solid var(--line);cursor:zoom-in;box-shadow:0 30px 80px -30px var(--c49)}
+:where(#cv) .m-lnote{margin-top:14px;color:var(--c47);font-weight:600;font-size:15px}
+:where(#cv) .m-vpill{display:inline-block;margin:0 0 18px 10px;color:var(--ac);font-weight:700;font-size:14px;text-decoration:none;border:1px solid var(--ac2);border-radius:999px;padding:6px 14px}
+:where(#cv) .m-cvbox{max-width:480px;margin:0 auto 30px}
+:where(#cv) .m-jsec{padding:50px 0}
+:where(#cv) .m-jbw{max-width:480px;margin:0 auto}
+:where(#cv) .m-pbar{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--c50);backdrop-filter:blur(12px);border-top:1px solid var(--line);padding:12px max(16px,env(safe-area-inset-left)) calc(12px + env(safe-area-inset-bottom));display:none;align-items:center;gap:14px}
+:where(#cv) .m-pbar.m-on{display:flex}
+:where(#cv) .m-pbar b{font-size:22px}
+:where(#cv) .m-pbar small{color:var(--mut);display:block;font-size:13px}
+:where(#cv) .m-pbar .m-btn{margin-left:auto;padding:15px 28px}
+#cv{position:relative}
+:where(#cv) .m-hero .m-h1{margin-bottom:26px}
+:where(#cv) .m-lbl{font:700 12px ui-monospace,Menlo,monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--ac);margin:0 0 10px}
+:where(#cv) .m-blk{max-width:460px;margin:0 auto 26px;text-align:center}
+:where(#cv) .m-cap{margin:12px auto 0;color:var(--c25);font-size:16px;max-width:420px}
+:where(#cv) .m-dabtn{display:inline-flex;align-items:center;gap:8px;background:var(--c21);color:var(--c20);border:0;border-radius:10px;padding:15px 26px;font:700 17px -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;cursor:pointer;margin-top:6px}
+:where(#cv) .m-mk{max-width:460px;margin:0 auto 20px;border:1px dashed var(--c47);border-radius:12px;padding:10px 14px;color:var(--c47);font-size:14px;text-align:center}
+:where(#cv) .m-pop{animation:m-pp .35s ease}
+@keyframes m-pp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+:where(#cv) .m-toast{position:fixed;top:max(12px,env(safe-area-inset-top));left:12px;right:12px;max-width:440px;margin:0 auto;z-index:90;background:var(--c51);color:var(--c20);border-radius:16px;padding:14px 16px;box-shadow:0 14px 40px var(--c52);border:1px solid var(--c53);font-size:15px;display:none}
+:where(#cv) .m-toast.m-on{display:block;animation:m-pp .35s ease}
+:where(#cv) .m-toast small{display:block;color:var(--c47);font-size:12px;margin-bottom:4px;letter-spacing:.06em;text-transform:uppercase}
+:where(#cv) .m-toast .m-tb2{display:flex;gap:8px;margin-top:10px}
+:where(#cv) .m-toast .m-tb2 span{flex:1;text-align:center;border-radius:8px;padding:8px;font-weight:700}
+:where(#cv) .m-how .m-hl{max-width:620px;margin:0 auto 34px;text-align:center;color:var(--c25);font-size:18px}
+:where(#cv) .m-how h2{text-align:center;margin-bottom:18px}
+:where(#cv) .m-how .m-hs{text-align:center;font-size:clamp(20px,3vw,26px);margin:0 0 20px}
+:where(#cv) .m-hg{display:grid;gap:14px;max-width:860px;margin:0 auto 14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr))}
+:where(#cv) .m-hc{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px 22px;text-align:center}
+:where(#cv) .m-hc .m-hi{font-size:30px;line-height:1;margin-bottom:12px}
+:where(#cv) .m-hc h4{font-size:19px;margin:0 0 10px;color:var(--fg)}
+:where(#cv) .m-hc p{margin:0;color:var(--c25);font-size:16px;line-height:1.5}
+:where(#cv) .m-hconf{max-width:860px;margin:0 auto 30px;border-color:var(--ac2)}
+:where(#cv) .m-hx{max-width:620px;margin:0 auto 28px;text-align:center;font-size:18px;color:var(--fg)}
+:where(#cv) .m-hbtn{display:block;margin:0 auto;border:0;cursor:pointer}
+:where(#cv) .m-hfull{max-width:520px;margin:30px auto 0;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px 22px}
+:where(#cv) .m-hfull h3{margin:0 0 14px;font-size:20px}
+:where(#cv) .m-hfull p{margin:0 0 14px;color:var(--c25);font-size:16px;line-height:1.6}
+:where(#cv) .m-hfull p:last-child{margin-bottom:0}
+:where(#cv) .m-hfull b{color:var(--fg)}
+:where(#cv) .m-acb.m-pulse{animation:m-glow 1s ease-in-out infinite;border-width:3px;padding:20px 22px}
+@keyframes m-glow{0%,100%{box-shadow:0 0 0 0 var(--c54),0 0 0 var(--c54);border-color:var(--c55)}50%{box-shadow:0 0 0 7px var(--c56),0 0 38px 4px var(--c11);border-color:var(--c57)}}
+:where(#cv) .m-acb.m-pulse[aria-expanded=true]{animation:none;border-color:var(--ac2)}
+@media (prefers-reduced-motion:reduce){:where(#cv) .m-acb.m-pulse{animation:none}}
+#cv .m-sec:has(+ .m-accs){padding-bottom:0}
+#cv .m-accs{padding-top:40px}
+:where(#cv) .m-inside2{padding-top:6px;text-align:center}
+:where(#cv) .m-inside2 .m-fb>*:not(.m-mw):not(.m-bt){text-align:center}
+:where(#cv) .m-inside2 .m-fbs{display:flex;flex-direction:column;gap:64px}
+:where(#cv) .m-inside2 .m-fb{display:grid;grid-template-columns:minmax(0,1fr);gap:26px;justify-items:center}
+:where(#cv) .m-inside2 .m-th-g{display:grid;gap:16px;width:100%;max-width:560px;margin:0 auto}
+:where(#cv) .m-inside2 .m-bt{width:100%;max-width:560px;margin:0 auto}
+:where(#cv) .m-inside2 .m-wc{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px 22px;text-align:center;width:100%}
+:where(#cv) .m-inside2 .m-ico{display:inline-flex;align-items:center;justify-content:center;width:50px;height:50px;margin:0 auto 16px;border-radius:16px;color:var(--c58);background:linear-gradient(145deg,var(--c59),var(--c60));box-shadow:0 12px 26px -10px var(--c11)}
+:where(#cv) .m-inside2 .m-wc h3{margin:0 0 12px;font-size:clamp(22px,3vw,28px);line-height:1.2;letter-spacing:-.01em;color:var(--fg)}
+:where(#cv) .m-inside2 .m-wc p{margin:0;font-size:17px;line-height:1.55;color:var(--c25)}
+:where(#cv) .m-inside2 .m-wc ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:16px}
+:where(#cv) .m-inside2 .m-wc li{margin:0;padding:0;font-size:17px;line-height:1.55;color:var(--c25);text-align:center;list-style:none}
+:where(#cv) .m-inside2 .m-wc li::marker{content:""}
+:where(#cv) .m-inside2 .m-wc li b{color:var(--fg)}
+:where(#cv) .m-inside2 .m-wc a{color:var(--ac);font-weight:700}
+:where(#cv) .m-inside2 .m-ex{margin-top:18px;padding:16px 18px;background:var(--c61);border:1px solid var(--c62);border-left:3px solid var(--ac);border-radius:14px;font-size:16px;line-height:1.55;color:var(--fg);text-align:center}
+:where(#cv) .m-inside2 .m-mw{position:relative;width:100%;display:flex;justify-content:center;padding:6px 0 10px}
+:where(#cv) .m-inside2 .m-mw::before{content:'';position:absolute;inset:6% 4%;border-radius:50%;background:radial-gradient(closest-side,var(--c63),var(--c61) 62%,var(--c54))}
+:where(#cv) .m-inside2 .m-mw.m-two{flex-wrap:wrap;gap:34px 26px;align-items:flex-start}
+:where(#cv) .m-inside2 .m-ip{--w:min(340px,calc(100vw - 48px));position:relative;width:var(--w);flex:0 0 auto}
+:where(#cv) .m-inside2 .m-ip-f{position:relative;padding:calc(var(--w)*.011);border-radius:calc(var(--w)*.172);background:linear-gradient(140deg,var(--c64) 0%,var(--c65) 22%,var(--c66) 46%,var(--c67) 70%,var(--c68) 100%);box-shadow:0 0 0 1px var(--c69),inset 0 0 0 1px var(--c70),0 0 60px 4px var(--c27),0 36px 56px -18px var(--c71)}
+:where(#cv) .m-inside2 .m-ip-bz{padding:calc(var(--w)*.026);border-radius:calc(var(--w)*.162);background:var(--c72);box-shadow:inset 0 0 0 1px var(--c73)}
+:where(#cv) .m-inside2 .m-ip-sc{position:relative;aspect-ratio:393/852;border-radius:calc(var(--w)*.14);overflow:hidden;background:var(--c74)}
+:where(#cv) .m-inside2 .m-ip-st{position:absolute;z-index:4;top:0;left:0;right:0;height:calc(var(--w)*.14);display:flex;align-items:center;justify-content:space-between;padding:calc(var(--w)*.012) calc(var(--w)*.07) 0 calc(var(--w)*.085);background:var(--c74);color:var(--c20);font:520 calc(var(--w)*.047)/1 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;pointer-events:none}
+:where(#cv) .m-inside2 .m-ip-st .m-r{display:flex;align-items:center;gap:calc(var(--w)*.018)}
+:where(#cv) .m-inside2 .m-ip-st svg{height:calc(var(--w)*.036);width:auto;display:block}
+:where(#cv) .m-inside2 .m-ip-di{position:absolute;z-index:5;top:calc(var(--w)*.028);left:50%;width:calc(var(--w)*.28);height:calc(var(--w)*.082);margin-left:calc(var(--w)*-.14);border-radius:999px;background:var(--c17);box-shadow:0 0 0 1px var(--c75);pointer-events:none}
+:where(#cv) .m-inside2 .m-ip-hb{position:absolute;z-index:5;bottom:calc(var(--w)*.02);left:50%;width:calc(var(--w)*.34);height:calc(var(--w)*.014);margin-left:calc(var(--w)*-.17);border-radius:9px;background:var(--c70);pointer-events:none}
+:where(#cv) .m-inside2 .m-ip-gl{position:absolute;z-index:6;inset:0;pointer-events:none;background:linear-gradient(118deg,var(--c76) 0%,var(--c77) 28%,var(--c77) 72%,var(--c41) 100%)}
+:where(#cv) .m-inside2 .m-ib{position:absolute;width:calc(var(--w)*.014);border-radius:2px;background:linear-gradient(90deg,var(--c67),var(--c78) 55%,var(--c79))}
+:where(#cv) .m-inside2 .m-ib.m-b1{left:calc(var(--w)*-.009);top:14%;height:3.2%}
+:where(#cv) .m-inside2 .m-ib.m-b2{left:calc(var(--w)*-.009);top:19%;height:6.6%}
+:where(#cv) .m-inside2 .m-ib.m-b3{left:calc(var(--w)*-.009);top:27.5%;height:6.6%}
+:where(#cv) .m-inside2 .m-ib.m-b4{right:calc(var(--w)*-.009);top:23%;height:10.5%}
+:where(#cv) .m-inside2 .m-sc{position:absolute;inset:0;overflow-y:auto;overflow-x:hidden;display:flex;flex-direction:column;gap:10px;padding:calc(var(--w)*.15) 10px 16px;scrollbar-width:none;-webkit-overflow-scrolling:touch;touch-action:pan-y;overscroll-behavior-y:auto}
+:where(#cv) .m-inside2 .m-sc::-webkit-scrollbar{display:none}
+:where(#cv) .m-inside2 .m-sc:not(.m-on){display:none}
+:where(#cv) .m-inside2 .m-seg{display:block;flex:0 0 auto;border-radius:14px;overflow:hidden;margin-top:0!important}
+:where(#cv) .m-inside2 .m-seg img{display:block;width:100%;height:auto}
+:where(#cv) .m-mknote{text-align:center;color:var(--mut);font-size:14px;margin:0 auto 6px;max-width:520px}
+:where(#cv) .m-mpsec{padding:22px 0 4px}
+:where(#cv) .m-mpsec .m-w{max-width:760px;display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}
+:where(#cv) .m-opt{border:1px dashed var(--line);border-radius:22px;padding:16px 14px 18px;display:grid;gap:12px;justify-items:center}
+:where(#cv) .m-optlab{font-weight:700;font-size:14px;letter-spacing:.4px;text-transform:uppercase;color:var(--ac);text-align:center}
+:where(#cv) .m-mph{margin:0;font-size:20px;text-align:center}
+:where(#cv) .m-mpsec .m-w>*,:where(#cv) .m-opt>*{min-width:0}
+:where(#cv) .m-ptiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;width:100%}
+:where(#cv) .m-pt{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:0 0 8px;overflow:hidden;color:var(--fg);font:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px;text-align:center}
+:where(#cv) .m-pt .m-pth{display:block;width:100%;height:56px;background:var(--c17) center top/cover no-repeat}
+:where(#cv) .m-pt b{color:var(--ac);font-size:clamp(12px,4vw,19px);margin-top:4px;white-space:nowrap}
+:where(#cv) .m-pt span{font-size:12px;color:var(--mut);padding:0 4px}
+:where(#cv) .m-feat{display:flex;align-items:center;gap:14px;width:100%;border:1px solid var(--line);background:var(--card);border-radius:18px;padding:12px;color:var(--fg);font:inherit;cursor:pointer;text-align:left}
+:where(#cv) .m-feat .m-fth{flex:none;width:84px;height:84px;border-radius:12px;background:var(--c17) center top/cover no-repeat}
+:where(#cv) .m-feat .m-ft{display:flex;flex-direction:column;gap:2px;min-width:0}
+:where(#cv) .m-feat b{font-size:32px;color:var(--ac);line-height:1.05}
+:where(#cv) .m-feat em{font-style:normal;font-size:13px;letter-spacing:.4px;text-transform:uppercase;color:var(--mut)}
+:where(#cv) .m-feat u{text-decoration:none;font-size:14px}
+:where(#cv) .m-pchips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;width:100%}
+:where(#cv) .m-pc{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:10px 4px;color:var(--fg);font:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px;text-align:center}
+:where(#cv) .m-pc b{color:var(--ac);font-size:clamp(12px,4vw,19px);white-space:nowrap}
+:where(#cv) .m-pc span{font-size:12px;color:var(--mut)}
+:where(#cv) .m-mpstack{display:grid;gap:14px}
+:where(#cv) .m-mq-b,:where(#cv) .m-mpstack figure,:where(#cv) .m-msin figure{margin:0;padding:14px;border-radius:20px;border:1px solid var(--c80);background:var(--c81);display:flex;flex-direction:column;gap:10px;min-width:0;text-align:left}
+:where(#cv) .m-mq-who{display:flex;align-items:center;gap:9px;color:var(--c20);font-size:15px}
+:where(#cv) .m-mq-who img{width:36px;height:36px;border-radius:50%;object-fit:cover}
+:where(#cv) .m-mq-who b{font-weight:700}
+:where(#cv) .m-mq-who span{color:var(--c82);font-size:14px}
+:where(#cv) .m-mq-cap{margin:0;font-size:15px;line-height:1.4;color:var(--c83)}
+:where(#cv) .m-mq-body{border-radius:12px;overflow:hidden;background:var(--c17)}
+:where(#cv) .m-mp-shot{display:block;width:100%;height:auto;max-height:480px;object-fit:contain}
+:where(#cv) .m-mq-pair{display:flex;gap:6px}
+:where(#cv) .m-mq-pair .m-mp-shot{width:50%;max-height:none}
+:where(#cv) .m-mq-big{font-size:38px;font-weight:700;color:var(--c6);line-height:1.05;letter-spacing:-.5px}
+:where(#cv) .m-mq-lab{font-size:14px;letter-spacing:.4px;text-transform:uppercase;color:var(--c84);margin-top:-6px}
+:where(#cv) .m-mq-multi{display:flex;gap:10px}
+:where(#cv) .m-mq-multi div{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+:where(#cv) .m-mq-multi small{font-size:14px;letter-spacing:.5px;color:var(--c85);font-weight:700}
+:where(#cv) .m-mq-multi b{font-size:clamp(13px,4.6vw,22px);color:var(--c6);white-space:nowrap}
+:where(#cv) .m-msheet{position:fixed;inset:0;z-index:200;background:var(--c86);overflow:auto;-webkit-overflow-scrolling:touch;padding:64px 14px 30px}
+:where(#cv) .m-msheet[hidden]{display:none}
+:where(#cv) .m-msin{max-width:520px;margin:0 auto;display:grid;gap:14px}
+:where(#cv) .m-mx{position:fixed;top:12px;right:14px;z-index:201;width:44px;height:44px;border-radius:50%;border:1px solid var(--c87);background:var(--c88);color:var(--c20);font:600 26px system-ui;cursor:pointer}
+:where(#cv) .m-mkh{text-align:center;font-size:clamp(22px,4vw,30px);margin:0 0 4px}
+:where(#cv) .m-accs .m-acb,:where(#cv) .m-accs .m-mkh{font-family:'Hanken Grotesk',system-ui,-apple-system,sans-serif}
+:where(#cv) .m-accs{border-top:1px solid var(--line)}
+:where(#cv) .m-accs .m-w{gap:10px;max-width:860px}
+:where(#cv) .m-accs .m-mkh{font-size:22px;font-weight:600;margin:0 0 4px}
+:where(#cv) .m-accs .m-acb{width:100%;max-width:430px;margin:0 auto;min-height:54px;padding:14px 46px;border-radius:16px;font-size:17px;font-weight:600;justify-content:center;text-align:center;position:relative;letter-spacing:0}
+:where(#cv) .m-accs .m-acb span{flex:none}
+:where(#cv) .m-accs .m-acb.m-pulse{padding-top:12px;padding-bottom:12px}
+:where(#cv) .m-accs .m-acb i{display:none}
+:where(#cv) .m-accs .m-acb::after{content:"+";position:absolute;right:18px;top:50%;transform:translateY(-52%);font-size:26px;font-weight:400;color:var(--ac);line-height:1}
+:where(#cv) .m-accs .m-acb[aria-expanded="true"]::after{content:"\2212"}
+:where(#cv) .m-accs{padding:34px 0 6px}
+:where(#cv) .m-accbody .m-sec{padding:6px 0}
+:where(#cv) .m-accbody .m-sec>.m-w>h2,:where(#cv) .m-accbody .m-sec>.m-w>.m-lede{display:none}
+:where(#cv) .m-saybox{display:grid;gap:18px;justify-items:center}
+:where(#cv) .m-saybox .m-inside2 .m-ip{margin:6px auto 0;--w:min(340px,calc(100vw - 72px))}
+:where(#cv) .m-saybox .m-mw{display:flex;justify-content:center}
+:where(#cv) .m-accs+.m-sec{padding:0}
+:where(#cv) .m-accs+.m-sec{padding:22px 0 0}
+:where(#cv) .m-fin{padding:34px 0 96px}
+@keyframes m-glow2{0%,100%{box-shadow:0 0 0 0 var(--c89),0 0 0 var(--c89);border-color:var(--c90)}50%{box-shadow:0 0 0 4px var(--c91),0 0 26px 2px var(--c92);border-color:var(--c93)}}
+:where(#cv) .m-acb.m-pulse2{animation:m-glow2 1.6s ease-in-out infinite}
+:where(#cv) .m-acb.m-pulse2[aria-expanded=true]{animation:none;border-color:var(--ac2)}
+@media (prefers-reduced-motion:reduce){:where(#cv) .m-acb.m-pulse2{animation:none}}
+#cv .m-sec.m-how{padding-bottom:56px!important}
+:where(#cv) .m-acb.m-pulse2{border-width:2px}
+/* live form, styled in the mockup's look (colors come from the mockup variables) */
+#cv .m-jb #formView,#cv .m-jb #statusView{width:100%;padding:0!important;gap:16px;display:grid;text-align:center}
+#cv .m-jb #statusView[hidden],#cv .m-jb #sWaiting[hidden],#cv .m-jb #sApproved[hidden],#cv .m-jb #sDenied[hidden]{display:none}
+#cv .m-jb #who{display:grid;gap:8px}
+#cv .m-jb .cap{font-size:13px!important;font-weight:400!important;letter-spacing:.1em!important;text-transform:uppercase!important;color:var(--mut)!important}
+#cv .m-jb #name{width:100%;min-height:0;background:var(--bg)!important;border:1px solid var(--line)!important;border-radius:14px!important;box-shadow:none!important;color:var(--fg)!important;font:inherit!important;font-weight:400!important;padding:16px!important;text-align:center}
+#cv .m-jb #name[data-ok]{border-color:var(--ac2)!important}
+#cv .m-jb #name[data-bad]{border-color:#ff8d7a!important}
+#cv .m-jb #name::placeholder{color:var(--mut)!important;opacity:.7}
+#cv .m-jb #status{min-height:0;font-size:14px!important;font-weight:400!important;color:var(--mut)!important}
+#cv .m-jb #status[data-bad]{color:#ff8d7a!important}
+#cv .m-jb #buy{display:grid;gap:16px;width:100%;padding:0!important}
+#cv .m-jb .or{display:flex;align-items:center;gap:12px;color:var(--mut)!important;font-size:14px!important}
+#cv .m-jb .or i{flex:1;height:1px;background:var(--line)!important}
+#cv .m-jb .outline,#cv .m-jb #cash,#cv .m-jb #paypal,#cv .m-jb .cta.ghost{border:1px solid var(--ac2)!important;background:var(--c15)!important;color:var(--fg)!important;font:700 17px -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif!important;border-radius:16px!important;padding:17px!important;min-height:0;cursor:pointer;width:100%;box-shadow:none!important}
+#cv .m-jb .linkbtn{color:var(--ac)!important;font:inherit!important;font-size:14px!important;text-decoration:underline;background:none!important;border:0!important;padding:6px!important;min-height:0;cursor:pointer}
+#cv .m-jb .toggle{display:flex;gap:4px;padding:4px!important;background:var(--bg)!important;border:1px solid var(--line)!important;border-radius:999px!important;width:100%}
+#cv .m-jb .toggle button{flex:1;min-height:44px;border:0!important;border-radius:999px!important;background:transparent!important;color:var(--mut)!important;font:700 16px -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif!important;display:flex;align-items:center;justify-content:center;gap:8px;cursor:pointer}
+#cv .m-jb .toggle button[aria-pressed=true]{background:linear-gradient(180deg,var(--c9),var(--c10))!important;color:var(--ink)!important}
+#cv .m-jb .toggle .save{white-space:nowrap;background:transparent!important;color:inherit!important;font-size:13px!important;padding:0!important;border-radius:0!important}
+#cv .m-jb .price{display:grid;gap:2px;text-align:center}
+#cv .m-jb .price .line{display:flex;align-items:baseline;justify-content:center;gap:8px;color:var(--fg)!important;font-size:26px!important;font-weight:700!important}
+#cv .m-jb .price .line s{color:var(--mut)!important;font-size:18px!important;font-weight:400!important}
+#cv .m-jb .price .saving{color:var(--ac)!important;font-size:15px!important}
+#cv .m-jb .deal{background:none!important;border:0!important;box-shadow:none!important;border-radius:0!important;padding:0!important;text-align:center;display:block;width:100%}
+#cv .m-jb .deal .lab{font-size:13px!important;letter-spacing:.12em!important;text-transform:uppercase!important;color:var(--mut)!important}
+#cv .m-jb .deal .amt{display:block;margin-top:0}
+#cv .m-jb .deal .amt b{font-size:56px!important;font-weight:700!important;letter-spacing:-.03em!important;margin-right:8px;color:var(--fg)!important}
+#cv .m-jb .deal .amt span{font-size:inherit!important;color:var(--mut)!important}
+#cv .m-jb .deal .sm{color:var(--ac)!important;font-size:15px!important;margin-top:2px}
+#cv .m-jb #pay{width:100%;min-height:0;display:inline-flex;align-items:center;justify-content:center;gap:0;border:0!important;border-radius:999px!important;background:linear-gradient(180deg,var(--c9),var(--c10))!important;color:var(--ink)!important;font:700 18px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif!important;letter-spacing:0!important;padding:19px 34px!important;cursor:pointer;box-shadow:0 10px 30px -8px var(--c11)!important}
+#cv .m-jb #pay #chev{display:none}
+#cv .m-jb #menu{display:block;background:none!important;border:0!important;box-shadow:none!important;padding:0!important}
+#cv .m-jb #menu[hidden]{display:none}
+#cv .m-jb #menu .pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#cv .m-jb #payNote{margin-top:10px;font-size:14px!important;color:var(--mut)!important}
+#cv .m-jb #cue{display:none!important}
+#cv .m-jb .card{background:none!important;border:0!important;box-shadow:none!important;padding:0!important;display:grid;gap:16px;text-align:center}
+#cv .m-jb .card h2{font-size:24px!important;font-weight:700!important;color:var(--fg)!important;margin:0}
+#cv .m-jb .card h2.big{font-size:24px!important}
+#cv .m-jb .card p{color:var(--mut)!important;font-size:17px!important}
+#cv .m-jb .dots{display:flex;gap:8px;justify-content:center}
+#cv .m-jb .dots span{width:10px;height:10px;border-radius:50%!important;background:var(--ac)!important;animation:m-b 1s infinite}
+#cv .m-jb .dots span:nth-child(2){animation-delay:.15s}
+#cv .m-jb .dots span:nth-child(3){animation-delay:.3s}
+#cv .m-jb .tick{width:56px;height:56px;border-radius:50%!important;background:var(--ac)!important;color:var(--ink)!important;display:grid;place-items:center;margin:0 auto}
+#cv .m-jb .cta:not(.ghost){display:inline-flex;align-items:center;justify-content:center;width:100%;border:0!important;border-radius:999px!important;background:linear-gradient(180deg,var(--c9),var(--c10))!important;color:var(--ink)!important;font:700 18px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif!important;padding:19px 34px!important;text-decoration:none;box-shadow:0 10px 30px -8px var(--c11)!important}
+#cv .test-banner{margin:0 auto 14px;max-width:480px}
+#cv #pb.m-pbar{display:flex!important;visibility:hidden}
+#cv #pb.m-pbar.on{visibility:visible}
+#cv .m-pbar #pbBtn{margin-left:auto;display:inline-flex;align-items:center;justify-content:center;border:0!important;border-radius:999px!important;background:linear-gradient(180deg,var(--c9),var(--c10))!important;color:var(--ink)!important;font:700 18px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif!important;padding:15px 28px!important;cursor:pointer;box-shadow:0 10px 30px -8px var(--c11)!important;width:auto;min-height:0}
+#cv .m-fin .m-btn,#cv .m-top .m-btn{text-decoration:none}
+#cv a.m-tl{color:var(--mut)!important;text-decoration:underline;font-size:13px!important;display:inline-block;margin-top:10px}
+
+#cv{position:relative}
+
+</style>
+</head>
 <body>
-
 <div class="vc c" id="vc" hidden><div class="vc-n"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><span id="vcN"></span></div><div class="vc-s" id="vcS"></div></div>
-<header class="hero">
-<div class="glows"><i class="glow g1"></i><i class="glow g2"></i><i class="glow g3"></i></div>
-<div class="hero-in">
-
-<div id="testBanner" class="test-banner" hidden></div>
-
-
-<div class="brand">Fam &amp; Friends Trading</div>
-
-<div class="mid"><h1><span>Trade with a</span><span>plan, every</span><span>trading day</span></h1>
-<div class="nums" role="list"><div role="listitem"><b>2020</b><span>Posting levels publicly since</span></div><div role="listitem"><b>4 indices</b><span>SPY, QQQ, DIA, and IWM</span></div></div><ul class="chk"><li>A pre-market plan every trading morning</li><li>Live updates as price moves from level to level</li><li>Help with a trade you are planning or already in</li></ul><button class="pay joinTop" type="button" onclick="var f=document.getElementById('formView');if(f)f.scrollIntoView({behavior:'smooth',block:'start'})">Join Full Access</button><div class="mq-wrap"><div class="mq-ph">Member profits</div><div class="mq-list" id="mqList"><figure class="mq-b"><div class="mq-big">+134.68%</div><div class="mq-lab">Portfolio, today</div><div class="mq-body"><img class="mp-shot" src="img/mp-bb-portfolio-a4cde70814.jpg" width="520" height="862" alt="Robinhood portfolio showing 875.86 dollars, up 502.65 dollars today" decoding="async"></div><div class="mq-who"><img src="img/mp-av-bb-918cf75be8.jpg" width="36" height="36" alt=""><b>BBNYC1</b><span>Robinhood</span></div></figure><figure class="mq-b"><div class="mq-multi"><div><small>NVDA</small><b>+$825.00</b></div><div><small>IWM</small><b>+$210.00</b></div><div><small>QQQ</small><b>+$395.00</b></div></div><div class="mq-lab">Sold puts, Nov 19 and 20</div><div class="mq-body"><img class="mp-shot" src="img/mp-bb-history-eb658c1031.jpg" width="520" height="891" alt="Robinhood history with sold puts and a note that most trades this week took 30 minutes" decoding="async"></div><div class="mq-who"><img src="img/mp-av-bb-918cf75be8.jpg" width="36" height="36" alt=""><b>BBNYC1</b><span>11/20/26</span></div></figure><figure class="mq-b"><div class="mq-big">+127.36%</div><div class="mq-lab">Total return, Jan 30 to Jul 29</div><div class="mq-body"><img class="mp-shot" src="img/mp-return-c227f4cd82.jpg" width="900" height="408" alt="Cumulative rate of return chart, total return 127.36 percent" loading="lazy" decoding="async"></div><div class="mq-who"><img src="img/mp-av-zaius-a394e7ab69.jpg" width="36" height="36" alt=""><b>Dr_Zaius</b><span>7/30/26</span></div><p class="mq-cap">It is possible if you put your mind to it, and you surround yourself with the right people.</p></figure><figure class="mq-b"><div class="mq-big">+$2,107.32</div><div class="mq-lab">Cumulative P&amp;L, ASTS</div><div class="mq-body"><img class="mp-shot" src="img/mp-webull-c39262a5df.jpg" width="560" height="863" alt="Webull cumulative profit and loss card, plus 2,107.32 dollars" loading="lazy" decoding="async"></div><div class="mq-who"><img src="img/mp-av-radar-9fe9e645ef.jpg" width="36" height="36" alt=""><b>Radar Contact</b><span>7/10/26</span></div><p class="mq-cap">ASTS was a day trade after all. $2,100 profit into the weekend.</p></figure><figure class="mq-b"><div class="mq-big">+$120.00</div><div class="mq-lab">Realized profit, QQQ put</div><div class="mq-body"><div class="mq-pair"><img class="mp-shot" src="img/mp-rh-buy-2b7476a42d.jpg" width="480" height="662" alt="Robinhood buy order for a QQQ put" loading="lazy" decoding="async"><img class="mp-shot" src="img/mp-rh-sell-a78a14aaac.jpg" width="480" height="750" alt="Robinhood sell order for a QQQ put, realized profit 120 dollars" loading="lazy" decoding="async"></div></div><div class="mq-who"><img src="img/mp-av-sbroomy-2c196754ce.jpg" width="36" height="36" alt=""><b>SBroomy519</b><span>7/2/26</span></div></figure><figure class="mq-b"><div class="mq-big">2/2</div><div class="mq-lab">Win streak</div><div class="mq-body"><img class="mp-shot" src="img/mp-sqqq-9b55658f5d.jpg" width="1000" height="140" alt="SQQQ.TO buy and sell order table" loading="lazy" decoding="async"></div><div class="mq-who"><img src="img/mp-av-zaius-a394e7ab69.jpg" width="36" height="36" alt=""><b>Dr_Zaius</b><span>2/12/26</span></div><p class="mq-cap">Current win streak is 2/2. All possible by taking information that @RicoElite has shared and critically looking at how I play.</p></figure></div><button class="mqmore" id="mqMore" type="button" aria-expanded="false">See more profits</button></div>
-
-</div>
-</div>
-</header><header class="hero formhero"><div class="glows"><i class="glow g1"></i><i class="glow g2"></i><i class="glow g3"></i></div><div class="hero-in"><div class="mid"><!-- the form -->
+<div class="m-osite" id="cv"><div class="m-top"><div class="m-w"><b>Fam &amp; Friends Trading</b><a class="m-btn" href="#cvbox">Join now</a></div></div><header class="m-hero"><div class="m-w"><span class="m-eyebrow">Full Access</span><a class="m-vpill" href=https://www.stocktwits.com/RicoElite target=_blank rel=noopener>Verified on Stocktwits</a><div class="m-h1" role="heading" aria-level="1">Trade with a plan, <em>every trading day</em></div><div class="m-nums"><div><b>2020</b><span>Posting levels publicly since</span></div><div><b>4 indices</b><span>SPY, QQQ, DIA, and IWM</span></div></div><ul class="m-chk2"><li>A pre-market plan every trading morning</li><li>Live updates as price moves from level to level</li><li>Help with a trade you are planning or already in</li></ul><div class="m-jbw m-cvbox" id="cvbox"><div class="m-jb"><div id="testBanner" class="test-banner" hidden></div>
 <div id="formView" class="mid" style="flex-grow:0;padding:0;gap:14px">
 <div class="stack" id="who" data-mode="type">
 <label class="cap" for="name">Discord username</label>
@@ -967,34 +1427,52 @@ html.tB .mbtn.hot{border-color:#9AF5CB}
 </div>
 </div>
 
-</div></div></header>
-
-<section class="more"><h2 class="more-h">Want to know more?</h2><div class="mrow"><button class="mbtn hot" type="button" aria-expanded="false" aria-controls="m1"><span>What&#39;s included with Full Access</span></button><div class="mpanel" id="m1" hidden><section class="feat kC">
-<div class="fg"><i class="glow a"></i><i class="glow b"></i><i class="glow c"></i></div>
-<div class="feat-in">
-<div class="feat-head rv"><h2>What's included with Full Access</h2></div>
-
-<div class="feat-body">
-<div class="fbs">
-<div class="th rv" id="f-help"><div class="th-g"><div class="wc"><span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M9 11h6M9 14h4"/></svg></span><h3>Trade Assistance</h3><p>Ask me about a trade you are planning or already in. You get an answer from a real person, who looks at the levels with you.</p></div><div class="wc"><span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M4 19h16"/><path d="M7 15l4-4 3 3 5-6"/></svg></span><h3>Trade Review</h3><p>Show me a trade that did not work. We go through it together to find what went wrong. Then you know what to do differently next time.</p></div></div></div>
-<article class="fb" id="f-pre" data-f="pre">
-<div class="bt rv"><div class="wc">
-<span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18h16M7 18a5 5 0 0 1 10 0M12 5v3M5.2 9.2l2 2M18.8 9.2l-2 2"/></svg></span><h3>Pre-Market Plan, every trading morning</h3>
+</div></div></div></header><section class="m-mpsec"><div class="m-w"><h2 class="m-mph">Member profits</h2><div class="m-ptiles"><button type="button" class="m-pt" data-i="0"><i class="m-pth" style="background-image:url(img/hy-761d11537c.jpg)"></i><b>+134.68%</b><span>Portfolio, today</span></button><button type="button" class="m-pt" data-i="1"><i class="m-pth" style="background-image:url(img/hy-aa34c71e8c.jpg)"></i><b>+$1,430.00</b><span>NVDA, IWM, QQQ</span></button><button type="button" class="m-pt" data-i="2"><i class="m-pth" style="background-image:url(img/hy-22a781cd4f.jpg)"></i><b>+127.36%</b><span>Total return</span></button><button type="button" class="m-pt" data-i="3"><i class="m-pth" style="background-image:url(img/hy-93e63c7f12.jpg)"></i><b>+$2,107.32</b><span>ASTS</span></button><button type="button" class="m-pt" data-i="4"><i class="m-pth" style="background-image:url(img/hy-afd70900de.jpg)"></i><b>+$120.00</b><span>QQQ put</span></button><button type="button" class="m-pt" data-i="5"><i class="m-pth" style="background-image:url(img/hy-f1d709afd6.jpg)"></i><b>2/2</b><span>Win streak</span></button></div></div></section>
+<div class="m-msheet" id="msheet" hidden><button type="button" class="m-mx" aria-label="Close">&times;</button><div class="m-msin"></div></div><template id="mqT"><figure class="m-mq-b"><div class="m-mq-big">+134.68%</div><div class="m-mq-lab">Portfolio, today</div><div class="m-mq-body"><img class="m-mp-shot" src="img/mp-bb-portfolio-a4cde70814.jpg" width="520" height="862" alt="Robinhood portfolio showing 875.86 dollars, up 502.65 dollars today" decoding="async"></div><div class="m-mq-who"><img src="img/mp-av-bb-918cf75be8.jpg" width="36" height="36" alt=""><b>BBNYC1</b><span>Robinhood</span></div></figure><figure class="m-mq-b"><div class="m-mq-multi"><div><small>NVDA</small><b>+$825.00</b></div><div><small>IWM</small><b>+$210.00</b></div><div><small>QQQ</small><b>+$395.00</b></div></div><div class="m-mq-lab">Sold puts, Nov 19 and 20</div><div class="m-mq-body"><img class="m-mp-shot" src="img/mp-bb-history-eb658c1031.jpg" width="520" height="891" alt="Robinhood history with sold puts and a note that most trades this week took 30 minutes" decoding="async"></div><div class="m-mq-who"><img src="img/mp-av-bb-918cf75be8.jpg" width="36" height="36" alt=""><b>BBNYC1</b><span>11/20/26</span></div></figure><figure class="m-mq-b"><div class="m-mq-big">+127.36%</div><div class="m-mq-lab">Total return, Jan 30 to Jul 29</div><div class="m-mq-body"><img class="m-mp-shot" src="img/mp-return-c227f4cd82.jpg" width="900" height="408" alt="Cumulative rate of return chart, total return 127.36 percent" loading="lazy" decoding="async"></div><div class="m-mq-who"><img src="img/mp-av-zaius-a394e7ab69.jpg" width="36" height="36" alt=""><b>Dr_Zaius</b><span>7/30/26</span></div><p class="m-mq-cap">It is possible if you put your mind to it, and you surround yourself with the right people.</p></figure><figure class="m-mq-b"><div class="m-mq-big">+$2,107.32</div><div class="m-mq-lab">Cumulative P&amp;L, ASTS</div><div class="m-mq-body"><img class="m-mp-shot" src="img/mp-webull-c39262a5df.jpg" width="560" height="863" alt="Webull cumulative profit and loss card, plus 2,107.32 dollars" loading="lazy" decoding="async"></div><div class="m-mq-who"><img src="img/mp-av-radar-9fe9e645ef.jpg" width="36" height="36" alt=""><b>Radar Contact</b><span>7/10/26</span></div><p class="m-mq-cap">ASTS was a day trade after all. $2,100 profit into the weekend.</p></figure><figure class="m-mq-b"><div class="m-mq-big">+$120.00</div><div class="m-mq-lab">Realized profit, QQQ put</div><div class="m-mq-body"><div class="m-mq-pair"><img class="m-mp-shot" src="img/mp-rh-buy-2b7476a42d.jpg" width="480" height="662" alt="Robinhood buy order for a QQQ put" loading="lazy" decoding="async"><img class="m-mp-shot" src="img/mp-rh-sell-a78a14aaac.jpg" width="480" height="750" alt="Robinhood sell order for a QQQ put, realized profit 120 dollars" loading="lazy" decoding="async"></div></div><div class="m-mq-who"><img src="img/mp-av-sbroomy-2c196754ce.jpg" width="36" height="36" alt=""><b>SBroomy519</b><span>7/2/26</span></div></figure><figure class="m-mq-b"><div class="m-mq-big">2/2</div><div class="m-mq-lab">Win streak</div><div class="m-mq-body"><img class="m-mp-shot" src="img/mp-sqqq-9b55658f5d.jpg" width="1000" height="140" alt="SQQQ.TO buy and sell order table" loading="lazy" decoding="async"></div><div class="m-mq-who"><img src="img/mp-av-zaius-a394e7ab69.jpg" width="36" height="36" alt=""><b>Dr_Zaius</b><span>2/12/26</span></div><p class="m-mq-cap">Current win streak is 2/2. All possible by taking information that @RicoElite has shared and critically looking at how I play.</p></figure></template><section class="m-sec m-how"><div class="m-w"><h2>How to follow the morning and level-to-level updates</h2>
+<p class="m-hl">Every trading day, you'll get a morning message with support and resistance levels for the indices. Throughout the session, you'll also get follow-up updates as price moves from level to level.</p>
+<h3 class="m-hs">What to actually watch for</h3>
+<div class="m-hg">
+<div class="m-hc"><div class="m-hi">🚨</div><h4>Watch for a false breakdown</h4><p>Price breaks below a level, then quickly reclaims it. The move below was a trap, not a real breakdown.</p></div>
+<div class="m-hc"><div class="m-hi">🔁</div><h4>Watch for an attempt to reclaim</h4><p>Price falls below a level. Watch to see if it is reclaimed. Failure to reclaim usually leads to a move lower to the next level of support.</p></div>
+<div class="m-hc"><div class="m-hi">📈</div><h4>Watch to see if resistance is cleared</h4><p>Price moves up to a level of resistance. If it clears and holds above, that usually leads to a move higher to the next level above.</p></div>
+<div class="m-hc"><div class="m-hi">⚡</div><h4>Watch for an attempt to reclaim the VWAP</h4><p>Price falls below the VWAP. Failure to reclaim it usually leads to continued weakness, and sometimes a retest of the lows.</p></div>
+</div>
+<div class="m-hc m-hconf"><div class="m-hi">✅</div><h4>Confirmation before entry</h4><p>Don't act just because a level was mentioned. Wait for price to confirm the condition (defended, cleared, reclaimed, or lost) before treating it as a signal.</p></div>
+<p class="m-hx">The updates give you the levels and setups to watch. What you do with them depends on your experience. If you are newer, follow along and learn how price moves from level to level. If you are more experienced, you can use the updates to take your own trades from level to level.</p>
+<button class="m-btn m-hbtn" type="button" aria-expanded="false">Read the full guide</button>
+<div class="m-hfull" hidden>
+<h3>💡 How To Follow The Morning &amp; Level-To-Level Updates</h3>
+<p>📅 Every trading day, you'll get a morning message with support and resistance levels for the indices. Throughout the session, you'll also get follow-up updates as price moves from level to level. All of it looks simple — and it is — but here's how to actually use it, not just read it.</p>
+<p>⚖️ Trading gaps is my go-to setup — but the main system behind all updates, morning or intraday, is following <b>price level to level</b>. There won't always be a gap up or down, but we can always take things level to level.</p>
+<h3>⚡ What To Actually Watch For</h3>
+<p>🚨 <b>Watch for a false breakdown</b> — We should watch for a false breakdown whenever the price falls below a level of support. This is about speed: if SPY, QQQ, DIA, or IWM quickly breaks below a level and then reverses fast, reclaiming that same level, that's a false breakdown — the initial move below was a trap, not a real breakdown.</p>
+<p>💡 <i>Tip: A long wick below, followed by a fast reclaim of support, is stronger confirmation of a false breakdown.</i></p>
+<p>It's common to see a false breakdown happen above a gap, below a level of support, and most commonly in the first 30 minutes of the session — regardless of the trend or price action in the remainder of the session. Watch for false breakdowns after significant sell-offs happen early in the session.</p>
+<p>🔁 <b>Watch for an attempt to reclaim</b> — We should watch for an attempt to reclaim a level of support breakdown whenever the price falls below a level. This is broader than a false breakdown — it's not about speed, it's about the outcome. Watch to see if the level is eventually reclaimed. Failure to reclaim usually leads to a move lower to the next level of support below.</p>
+<p>📈 <b>Watch to see if resistance is cleared</b> — We should watch to see if resistance is cleared whenever the price moves up to a level of resistance. When you see this message, it's likely after SPY, QQQ, DIA, or IWM has moved up to a level. Watch to see if resistance is cleared and <b>IF</b> the price holds above — clearing and holding above resistance usually leads to a move higher to the next level above.</p>
+<p>⚡ <b>Watch for an attempt to reclaim the VWAP</b> — We should watch for an attempt to reclaim the VWAP whenever the price falls below it. When you see this message, it's likely after SPY, QQQ, DIA, or IWM has fallen below the VWAP. Watch to see if the VWAP is reclaimed — failure to reclaim the VWAP usually leads to continued weakness, and sometimes a retest of the lows.</p>
+<p>📝 <i>Note: falling below the VWAP and losing the VWAP are not the same thing. Falling below can be brief — a quick dip that gets reclaimed fast. Losing the VWAP means it fails to hold as support and price stays below it. Only a real loss of the VWAP confirms the weaker move.</i></p>
+<p>✅ <b>Confirmation before entry</b> — Don't act just because a level was mentioned. Wait for price to actually confirm the condition (defended, cleared, reclaimed, or lost) before treating it as a signal.</p>
+</div></div></section><section class="m-accs"><div class="m-w"><h2 class="m-mkh">Want To Know More?</h2><button class="m-acb m-pulse" type="button" aria-expanded="false" data-a="CC1"><span>What's included with Full Access</span><i></i></button><div class="m-accbody" id="CC1" hidden><div class="m-inside2"><div class="m-fbs">
+<div class="m-th" id="f-help"><div class="m-th-g"><div class="m-wc"><span class="m-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M9 11h6M9 14h4"/></svg></span><h3>Trade Assistance</h3><p>Ask me about a trade you are planning or already in. You get an answer from a real person, who looks at the levels with you.</p></div><div class="m-wc"><span class="m-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M4 19h16"/><path d="M7 15l4-4 3 3 5-6"/></svg></span><h3>Trade Review</h3><p>Show me a trade that did not work. We go through it together to find what went wrong. Then you know what to do differently next time.</p></div></div></div>
+<article class="m-fb" id="f-pre" data-f="pre">
+<div class="m-bt"><div class="m-wc">
+<span class="m-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18h16M7 18a5 5 0 0 1 10 0M12 5v3M5.2 9.2l2 2M18.8 9.2l-2 2"/></svg></span><h3>Pre-Market Plan, every trading morning</h3>
 <p>Every morning starts with a pre-market update and trading conditions for SPY, QQQ, DIA, and IWM. Here is a real example:</p>
-<div class="ex">Support at $695.92 must be defended to increase the chances of a move higher. Resistance at $698.11 must be cleared to trigger a Gap and Go move. <strong>For long entry, take calls IF/when support at $695.92 is defended and trade to $698.11 and $699.40</strong>. For short entry, take puts <strong>IF</strong> QQQ fails to clear resistance at $698.11 and loses support at $695.92.</div>
+<div class="m-ex">Support at $695.92 must be defended to increase the chances of a move higher. Resistance at $698.11 must be cleared to trigger a Gap and Go move. <strong>For long entry, take calls IF/when support at $695.92 is defended and trade to $698.11 and $699.40</strong>. For short entry, take puts <strong>IF</strong> QQQ fails to clear resistance at $698.11 and loses support at $695.92.</div>
 </div></div>
-<div class="mw rv"><div class="ip "><i class="ib b1"></i><i class="ib b2"></i><i class="ib b3"></i><i class="ib b4"></i><div class="ip-f"><div class="ip-bz"><div class="ip-sc"><div class="sc on" data-f="pre"><div class="seg" style="background:rgb(46,42,41);margin-top:0px"><img decoding="async" src="img/p-03bc42aa52.webp" alt="Pre-market update for SPY and QQQ"></div><div class="seg" style="background:rgb(45,42,32);margin-top:0px"><img decoding="async" src="img/p-d66b3c919e.webp" alt="Pre-market update for DIA and IWM"></div></div><div class="ip-st"><span>7:38</span><span class="r"><svg viewBox="0 0 18 12" fill="#fff"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg><svg viewBox="0 0 17 12" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M1.5 4.2a10 10 0 0 1 14 0"/><path d="M4 7a6.4 6.4 0 0 1 9 0"/><circle cx="8.5" cy="10" r="1.2" fill="#fff" stroke="none"/></svg><svg viewBox="0 0 27 12" fill="none"><rect x=".6" y=".6" width="22.5" height="10.8" rx="3.2" stroke="#fff" stroke-opacity=".5"/><rect x="2.2" y="2.2" width="19.3" height="7.6" rx="2" fill="#fff"/><path d="M24.6 4v4c.9-.3 1.5-1.1 1.5-2s-.6-1.7-1.5-2z" fill="#fff" fill-opacity=".5"/></svg></span></div><i class="ip-di"></i><i class="ip-hb"></i><i class="ip-gl"></i></div></div></div></div></div>
+<div class="m-mw"><div class="m-ip"><i class="m-ib m-b1"></i><i class="m-ib m-b2"></i><i class="m-ib m-b3"></i><i class="m-ib m-b4"></i><div class="m-ip-f"><div class="m-ip-bz"><div class="m-ip-sc"><div class="m-sc m-on" data-f="pre"><div class="m-seg" style="background:rgb(46,42,41);margin-top:0px"><img decoding="async" src="img/hy-caf78b992d.jpg" alt="Pre-market update for SPY and QQQ"></div><div class="m-seg" style="background:rgb(45,42,32);margin-top:0px"><img decoding="async" src="img/hy-9ff9613b71.jpg" alt="Pre-market update for DIA and IWM"></div></div><div class="m-ip-st"><span>7:38</span><span class="m-r"><svg viewBox="0 0 18 12" fill="#fff"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg><svg viewBox="0 0 17 12" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M1.5 4.2a10 10 0 0 1 14 0"/><path d="M4 7a6.4 6.4 0 0 1 9 0"/><circle cx="8.5" cy="10" r="1.2" fill="#fff" stroke="none"/></svg><svg viewBox="0 0 27 12" fill="none"><rect x=".6" y=".6" width="22.5" height="10.8" rx="3.2" stroke="#fff" stroke-opacity=".5"/><rect x="2.2" y="2.2" width="19.3" height="7.6" rx="2" fill="#fff"/><path d="M24.6 4v4c.9-.3 1.5-1.1 1.5-2s-.6-1.7-1.5-2z" fill="#fff" fill-opacity=".5"/></svg></span></div><i class="m-ip-di"></i><i class="m-ip-hb"></i><i class="m-ip-gl"></i></div></div></div></div></div>
 </article>
-<article class="fb" id="f-intra" data-f="intra">
-<div class="bt rv"><div class="wc">
-<span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.5 2L4 14h6l-1 8 9-12h-6z"/></svg></span><h3>Live Intraday Updates</h3>
+<article class="m-fb" id="f-intra" data-f="intra">
+<div class="m-bt"><div class="m-wc">
+<span class="m-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.5 2L4 14h6l-1 8 9-12h-6z"/></svg></span><h3>Live Intraday Updates</h3>
 <p>Once the market is open, updates are posted as SPY, QQQ, DIA, and IWM move from level to level. Each one says whether a level was defended, cleared, reclaimed, or lost, and what to watch for next.</p>
 </div></div>
-<div class="mw rv"><div class="ip "><i class="ib b1"></i><i class="ib b2"></i><i class="ib b3"></i><i class="ib b4"></i><div class="ip-f"><div class="ip-bz"><div class="ip-sc"><div class="sc on" data-f="intra"><div class="seg" style="background:rgb(48,44,43);margin-top:0px"><img loading="lazy" decoding="async" src="img/p-12b76d78c3.webp" alt="Intraday update with a chart"></div><div class="seg" style="background:rgb(47,41,34);margin-top:0px"><img loading="lazy" decoding="async" src="img/p-2b8ff62553.webp" alt="Intraday update with charts"></div></div><div class="ip-st"><span>7:38</span><span class="r"><svg viewBox="0 0 18 12" fill="#fff"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg><svg viewBox="0 0 17 12" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M1.5 4.2a10 10 0 0 1 14 0"/><path d="M4 7a6.4 6.4 0 0 1 9 0"/><circle cx="8.5" cy="10" r="1.2" fill="#fff" stroke="none"/></svg><svg viewBox="0 0 27 12" fill="none"><rect x=".6" y=".6" width="22.5" height="10.8" rx="3.2" stroke="#fff" stroke-opacity=".5"/><rect x="2.2" y="2.2" width="19.3" height="7.6" rx="2" fill="#fff"/><path d="M24.6 4v4c.9-.3 1.5-1.1 1.5-2s-.6-1.7-1.5-2z" fill="#fff" fill-opacity=".5"/></svg></span></div><i class="ip-di"></i><i class="ip-hb"></i><i class="ip-gl"></i></div></div></div></div></div>
+<div class="m-mw"><div class="m-ip"><i class="m-ib m-b1"></i><i class="m-ib m-b2"></i><i class="m-ib m-b3"></i><i class="m-ib m-b4"></i><div class="m-ip-f"><div class="m-ip-bz"><div class="m-ip-sc"><div class="m-sc m-on" data-f="intra"><div class="m-seg" style="background:rgb(48,44,43);margin-top:0px"><img decoding="async" src="img/hy-ccf21c84c2.jpg" alt="Intraday update with a chart"></div><div class="m-seg" style="background:rgb(47,41,34);margin-top:0px"><img decoding="async" src="img/hy-e69ab734b8.jpg" alt="Intraday update with charts"></div></div><div class="m-ip-st"><span>7:38</span><span class="m-r"><svg viewBox="0 0 18 12" fill="#fff"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg><svg viewBox="0 0 17 12" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M1.5 4.2a10 10 0 0 1 14 0"/><path d="M4 7a6.4 6.4 0 0 1 9 0"/><circle cx="8.5" cy="10" r="1.2" fill="#fff" stroke="none"/></svg><svg viewBox="0 0 27 12" fill="none"><rect x=".6" y=".6" width="22.5" height="10.8" rx="3.2" stroke="#fff" stroke-opacity=".5"/><rect x="2.2" y="2.2" width="19.3" height="7.6" rx="2" fill="#fff"/><path d="M24.6 4v4c.9-.3 1.5-1.1 1.5-2s-.6-1.7-1.5-2z" fill="#fff" fill-opacity=".5"/></svg></span></div><i class="m-ip-di"></i><i class="m-ip-hb"></i><i class="m-ip-gl"></i></div></div></div></div></div>
 </article>
-<article class="fb" id="f-gap" data-f="gap">
-<div class="bt rv"><div class="wc">
-<span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4v16M6 8h0M6 7v6M12 9v10M12 12v4M18 5v12M18 8v6"/></svg></span><h3>Gap Tracker</h3>
+<article class="m-fb" id="m-f-gap" data-f="gap">
+<div class="m-bt"><div class="m-wc">
+<span class="m-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4v16M6 8h0M6 7v6M12 9v10M12 12v4M18 5v12M18 8v6"/></svg></span><h3>Gap Tracker</h3>
 <ul>
 <li><b>9:05 AM ET Pre-Market Gap Scan:</b> Every morning, it scans SPY, QQQ, DIA, IWM, and the Mag 7 (META, GOOGL, TSLA, AAPL, MSFT, AMZN, NVDA). Each one is labeled True Gap Up, True Gap Down, Higher Open, Lower Open, or Flat, with its price and percent change from the prior close. A ⚡ marks any move of 1% or more.</li>
 <li><b>4:15 PM ET Market Wrap-Up:</b> Every afternoon ends with a checklist for SPY, QQQ, DIA, and IWM. It shows new gaps, gaps officially filled, false gap fills, and new highs and lows, plus the VIX. Every open gap is saved in a Gap Library and checked daily until it fills.</li>
@@ -1002,11 +1480,11 @@ html.tB .mbtn.hot{border-color:#9AF5CB}
 <li><b>Gap Tracker site:</b> A live page you can open anytime, with live prices, the day's pre-market plan, and Plan History, which puts every past plan next to how that day played out. The scan, the wrap-up, and Deeper Analysis are posted by the Gap Tracker bot in Discord.</li>
 </ul>
 </div></div>
-<div class="mw rv two"><div class="pw"><div class="pcap">In Discord</div><div class="ip "><i class="ib b1"></i><i class="ib b2"></i><i class="ib b3"></i><i class="ib b4"></i><div class="ip-f"><div class="ip-bz"><div class="ip-sc"><div class="sc on" data-f="gapd"><div class="seg" style="background:rgb(26,25,30);margin-top:0px"><img loading="lazy" decoding="async" src="img/p-b0a75a88bb.webp" alt="9:05 Pre-Market Gap Scan"></div><div class="seg" style="background:rgb(45,44,51);margin-top:0px"><img loading="lazy" decoding="async" src="img/p-a631f8c885.webp" alt="Mag 7 in the 9:05 scan"></div><div class="seg" style="background:rgb(27,24,26);margin-top:0px"><img loading="lazy" decoding="async" src="img/p-4905311506.webp" alt="4:15 Market Wrap-Up"></div><div class="seg" style="background:rgb(45,43,51);margin-top:0px"><img loading="lazy" decoding="async" src="img/p-69cbf916e7.webp" alt="Highs and lows in the wrap-up"></div><div class="seg" style="background:rgb(44,44,49);margin-top:0px"><img loading="lazy" decoding="async" src="img/p-3845021dcb.webp" alt="DIA in the wrap-up"></div><div class="seg" style="background:rgb(43,44,51);margin-top:0px"><img loading="lazy" decoding="async" src="img/p-260a9d3c0c.webp" alt="IWM, VIX, and the Deeper Analysis button"></div><div class="seg" style="background:rgb(26,25,28);margin-top:0px"><img loading="lazy" decoding="async" src="img/p-faf4958cbe.webp" alt="Deeper Analysis"></div></div><div class="ip-st"><span>7:38</span><span class="r"><svg viewBox="0 0 18 12" fill="#fff"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg><svg viewBox="0 0 17 12" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M1.5 4.2a10 10 0 0 1 14 0"/><path d="M4 7a6.4 6.4 0 0 1 9 0"/><circle cx="8.5" cy="10" r="1.2" fill="#fff" stroke="none"/></svg><svg viewBox="0 0 27 12" fill="none"><rect x=".6" y=".6" width="22.5" height="10.8" rx="3.2" stroke="#fff" stroke-opacity=".5"/><rect x="2.2" y="2.2" width="19.3" height="7.6" rx="2" fill="#fff"/><path d="M24.6 4v4c.9-.3 1.5-1.1 1.5-2s-.6-1.7-1.5-2z" fill="#fff" fill-opacity=".5"/></svg></span></div><i class="ip-di"></i><i class="ip-hb"></i><i class="ip-gl"></i></div></div></div></div></div><div class="pw"><div class="pcap">On the site</div><div class="ip "><i class="ib b1"></i><i class="ib b2"></i><i class="ib b3"></i><i class="ib b4"></i><div class="ip-f"><div class="ip-bz"><div class="ip-sc"><div class="sc on" data-f="gap"><div class="seg" style="background:rgb(19,23,28);margin-top:0px"><img loading="lazy" decoding="async" src="img/p-91ec128fd3.webp" alt="Gap Tracker site"></div><div class="seg" style="background:rgb(19,23,28);margin-top:0px"><img loading="lazy" decoding="async" src="img/p-80cd59a5a1.webp" alt="Gap Tracker site, more"></div><div class="seg" style="background:rgb(20,23,31);margin-top:0px"><img loading="lazy" decoding="async" src="img/p-34e9077b09.webp" alt="Plan History"></div></div><iframe class="gapframe" src="https://livegapscan.netlify.app/" title="Gap Tracker, live"></iframe><div class="ip-st"><span>7:38</span><span class="r"><svg viewBox="0 0 18 12" fill="#fff"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg><svg viewBox="0 0 17 12" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M1.5 4.2a10 10 0 0 1 14 0"/><path d="M4 7a6.4 6.4 0 0 1 9 0"/><circle cx="8.5" cy="10" r="1.2" fill="#fff" stroke="none"/></svg><svg viewBox="0 0 27 12" fill="none"><rect x=".6" y=".6" width="22.5" height="10.8" rx="3.2" stroke="#fff" stroke-opacity=".5"/><rect x="2.2" y="2.2" width="19.3" height="7.6" rx="2" fill="#fff"/><path d="M24.6 4v4c.9-.3 1.5-1.1 1.5-2s-.6-1.7-1.5-2z" fill="#fff" fill-opacity=".5"/></svg></span></div><i class="ip-di"></i><i class="ip-hb"></i><i class="ip-gl"></i></div></div></div></div></div></div>
+<div class="m-mw m-two"><div class="m-pw"><div class="m-pcap">In Discord</div><div class="m-ip"><i class="m-ib m-b1"></i><i class="m-ib m-b2"></i><i class="m-ib m-b3"></i><i class="m-ib m-b4"></i><div class="m-ip-f"><div class="m-ip-bz"><div class="m-ip-sc"><div class="m-sc m-on" data-f="gapd"><div class="m-seg" style="background:rgb(26,25,30);margin-top:0px"><img decoding="async" src="img/hy-7f73eddf83.jpg" alt="9:05 Pre-Market Gap Scan"></div><div class="m-seg" style="background:rgb(45,44,51);margin-top:0px"><img decoding="async" src="img/hy-32b4b4164b.jpg" alt="Mag 7 in the 9:05 scan"></div><div class="m-seg" style="background:rgb(27,24,26);margin-top:0px"><img decoding="async" src="img/hy-de789752a6.jpg" alt="4:15 Market Wrap-Up"></div><div class="m-seg" style="background:rgb(45,43,51);margin-top:0px"><img decoding="async" src="img/hy-d1f4803fda.jpg" alt="Highs and lows in the wrap-up"></div><div class="m-seg" style="background:rgb(44,44,49);margin-top:0px"><img decoding="async" src="img/hy-f2dde24e4c.jpg" alt="DIA in the wrap-up"></div><div class="m-seg" style="background:rgb(43,44,51);margin-top:0px"><img decoding="async" src="img/hy-6f65e9058e.jpg" alt="IWM, VIX, and the Deeper Analysis button"></div><div class="m-seg" style="background:rgb(26,25,28);margin-top:0px"><img decoding="async" src="img/hy-1d919b9e8b.jpg" alt="Deeper Analysis"></div></div><div class="m-ip-st"><span>7:38</span><span class="m-r"><svg viewBox="0 0 18 12" fill="#fff"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg><svg viewBox="0 0 17 12" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M1.5 4.2a10 10 0 0 1 14 0"/><path d="M4 7a6.4 6.4 0 0 1 9 0"/><circle cx="8.5" cy="10" r="1.2" fill="#fff" stroke="none"/></svg><svg viewBox="0 0 27 12" fill="none"><rect x=".6" y=".6" width="22.5" height="10.8" rx="3.2" stroke="#fff" stroke-opacity=".5"/><rect x="2.2" y="2.2" width="19.3" height="7.6" rx="2" fill="#fff"/><path d="M24.6 4v4c.9-.3 1.5-1.1 1.5-2s-.6-1.7-1.5-2z" fill="#fff" fill-opacity=".5"/></svg></span></div><i class="m-ip-di"></i><i class="m-ip-hb"></i><i class="m-ip-gl"></i></div></div></div></div></div><div class="m-pw"><div class="m-pcap">On the site</div><div class="m-ip"><i class="m-ib m-b1"></i><i class="m-ib m-b2"></i><i class="m-ib m-b3"></i><i class="m-ib m-b4"></i><div class="m-ip-f"><div class="m-ip-bz"><div class="m-ip-sc"><div class="m-sc m-on" data-f="gap"><div class="m-seg" style="background:rgb(19,23,28);margin-top:0px"><img decoding="async" src="img/hy-f7220ea0fd.jpg" alt="Gap Tracker site"></div><div class="m-seg" style="background:rgb(19,23,28);margin-top:0px"><img decoding="async" src="img/hy-cdd841aed5.jpg" alt="Gap Tracker site, more"></div><div class="m-seg" style="background:rgb(20,23,31);margin-top:0px"><img decoding="async" src="img/hy-251b356b72.jpg" alt="Plan History"></div></div><iframe class="m-gapframe" src="https://livegapscan.netlify.app/" title="Gap Tracker, live"></iframe><div class="m-ip-st"><span>7:38</span><span class="m-r"><svg viewBox="0 0 18 12" fill="#fff"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg><svg viewBox="0 0 17 12" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M1.5 4.2a10 10 0 0 1 14 0"/><path d="M4 7a6.4 6.4 0 0 1 9 0"/><circle cx="8.5" cy="10" r="1.2" fill="#fff" stroke="none"/></svg><svg viewBox="0 0 27 12" fill="none"><rect x=".6" y=".6" width="22.5" height="10.8" rx="3.2" stroke="#fff" stroke-opacity=".5"/><rect x="2.2" y="2.2" width="19.3" height="7.6" rx="2" fill="#fff"/><path d="M24.6 4v4c.9-.3 1.5-1.1 1.5-2s-.6-1.7-1.5-2z" fill="#fff" fill-opacity=".5"/></svg></span></div><i class="m-ip-di"></i><i class="m-ip-hb"></i><i class="m-ip-gl"></i></div></div></div></div></div></div>
 </article>
-<article class="fb" id="f-radar" data-f="radar">
-<div class="bt rv"><div class="wc">
-<span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12l6-6"/></svg></span><h3>Market Radar</h3>
+<article class="m-fb" id="f-radar" data-f="radar">
+<div class="m-bt"><div class="m-wc">
+<span class="m-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12l6-6"/></svg></span><h3>Market Radar</h3>
 <ul>
 <li><b>Earnings Just Released:</b> As soon as a Mag 7 company's numbers are out, the bot posts EPS against the estimate, revenue, growth streak, insider transactions, and congress trades.</li>
 <li><b>Full Report:</b> For each Mag 7 stock, how it has reacted after past earnings. That includes the next-day move, the move over the following 21 trading days, and every past quarter.</li>
@@ -1014,11 +1492,11 @@ html.tB .mbtn.hot{border-color:#9AF5CB}
 <li><b>Search any quarter:</b> Use <code>!report</code>, <code>!earnings_call</code>, and <code>!earnings_released</code> any time.</li>
 </ul>
 </div></div>
-<div class="mw rv"><div class="ip "><i class="ib b1"></i><i class="ib b2"></i><i class="ib b3"></i><i class="ib b4"></i><div class="ip-f"><div class="ip-bz"><div class="ip-sc"><div class="sc on" data-f="radar"><div class="seg" style="background:rgb(26,24,30);margin-top:0px"><img loading="lazy" decoding="async" src="img/p-99e9d8b891.webp" alt="Earnings Just Released"></div><div class="seg" style="background:rgb(26,24,30);margin-top:0px"><img loading="lazy" decoding="async" src="img/p-9a2128b010.webp" alt="Full Report"></div><div class="seg" style="background:rgb(26,24,30);margin-top:0px"><img loading="lazy" decoding="async" src="img/p-bf42dba665.webp" alt="Every quarter and Extended Move"></div><div class="seg" style="background:rgb(27,26,31);margin-top:0px"><img loading="lazy" decoding="async" src="img/p-e29d1a2da3.webp" alt="Earnings Call Report"></div></div><div class="ip-st"><span>7:38</span><span class="r"><svg viewBox="0 0 18 12" fill="#fff"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg><svg viewBox="0 0 17 12" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M1.5 4.2a10 10 0 0 1 14 0"/><path d="M4 7a6.4 6.4 0 0 1 9 0"/><circle cx="8.5" cy="10" r="1.2" fill="#fff" stroke="none"/></svg><svg viewBox="0 0 27 12" fill="none"><rect x=".6" y=".6" width="22.5" height="10.8" rx="3.2" stroke="#fff" stroke-opacity=".5"/><rect x="2.2" y="2.2" width="19.3" height="7.6" rx="2" fill="#fff"/><path d="M24.6 4v4c.9-.3 1.5-1.1 1.5-2s-.6-1.7-1.5-2z" fill="#fff" fill-opacity=".5"/></svg></span></div><i class="ip-di"></i><i class="ip-hb"></i><i class="ip-gl"></i></div></div></div></div></div>
+<div class="m-mw"><div class="m-ip"><i class="m-ib m-b1"></i><i class="m-ib m-b2"></i><i class="m-ib m-b3"></i><i class="m-ib m-b4"></i><div class="m-ip-f"><div class="m-ip-bz"><div class="m-ip-sc"><div class="m-sc m-on" data-f="radar"><div class="m-seg" style="background:rgb(26,24,30);margin-top:0px"><img decoding="async" src="img/hy-efbd214a2b.jpg" alt="Earnings Just Released"></div><div class="m-seg" style="background:rgb(26,24,30);margin-top:0px"><img decoding="async" src="img/hy-1f6ffca446.jpg" alt="Full Report"></div><div class="m-seg" style="background:rgb(26,24,30);margin-top:0px"><img decoding="async" src="img/hy-22c3f399f1.jpg" alt="Every quarter and Extended Move"></div><div class="m-seg" style="background:rgb(27,26,31);margin-top:0px"><img decoding="async" src="img/hy-52dc690dc0.jpg" alt="Earnings Call Report"></div></div><div class="m-ip-st"><span>7:38</span><span class="m-r"><svg viewBox="0 0 18 12" fill="#fff"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg><svg viewBox="0 0 17 12" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M1.5 4.2a10 10 0 0 1 14 0"/><path d="M4 7a6.4 6.4 0 0 1 9 0"/><circle cx="8.5" cy="10" r="1.2" fill="#fff" stroke="none"/></svg><svg viewBox="0 0 27 12" fill="none"><rect x=".6" y=".6" width="22.5" height="10.8" rx="3.2" stroke="#fff" stroke-opacity=".5"/><rect x="2.2" y="2.2" width="19.3" height="7.6" rx="2" fill="#fff"/><path d="M24.6 4v4c.9-.3 1.5-1.1 1.5-2s-.6-1.7-1.5-2z" fill="#fff" fill-opacity=".5"/></svg></span></div><i class="m-ip-di"></i><i class="m-ip-hb"></i><i class="m-ip-gl"></i></div></div></div></div></div>
 </article>
-<article class="fb" id="f-log" data-f="log">
-<div class="bt rv"><div class="wc">
-<span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v12.9H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/></svg></span><h3>The Trade Log app</h3>
+<article class="m-fb" id="f-log" data-f="log">
+<div class="m-bt"><div class="m-wc">
+<span class="m-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v12.9H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/></svg></span><h3>The Trade Log app</h3>
 <p>Your own trading journal on your phone, with push alerts.</p>
 <ul style="margin-top:12px">
 <li><b>Morning grades:</b> Each index is graded A+, B+, or Weak from its pre-market condition. Live VIX and TNX prices are shown daily.</li>
@@ -1028,35 +1506,31 @@ html.tB .mbtn.hot{border-color:#9AF5CB}
 <li><b>MH Meter:</b> A heads-up on market health across six areas.</li>
 </ul>
 </div></div>
-<div class="mw rv"><div class="ip "><i class="ib b1"></i><i class="ib b2"></i><i class="ib b3"></i><i class="ib b4"></i><div class="ip-f"><div class="ip-bz"><div class="ip-sc"><div class="sc on" data-f="log"><div class="seg notif" style="background:rgb(11,12,17);margin-top:0px"><img decoding="async" src="img/p-e88150ee96.webp" alt="Level Watch alert"></div><div class="seg" style="background:rgb(12,14,18);margin-top:0px"><img loading="lazy" decoding="async" src="img/p-1901948cd0.webp" alt="Enter a Plan"></div><div class="seg" style="background:rgb(15,19,25);margin-top:0px"><img loading="lazy" decoding="async" src="img/p-30bd6b2b3d.webp" alt="Key Levels"></div><div class="seg" style="background:rgb(14,15,19);margin-top:0px"><img loading="lazy" decoding="async" src="img/p-92ae87053f.webp" alt="MH Meter"></div><div class="seg" style="background:rgb(15,19,25);margin-top:0px"><img loading="lazy" decoding="async" src="img/p-e48c43999f.webp" alt="Compounding"></div></div><div class="ip-st"><span>7:38</span><span class="r"><svg viewBox="0 0 18 12" fill="#fff"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg><svg viewBox="0 0 17 12" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M1.5 4.2a10 10 0 0 1 14 0"/><path d="M4 7a6.4 6.4 0 0 1 9 0"/><circle cx="8.5" cy="10" r="1.2" fill="#fff" stroke="none"/></svg><svg viewBox="0 0 27 12" fill="none"><rect x=".6" y=".6" width="22.5" height="10.8" rx="3.2" stroke="#fff" stroke-opacity=".5"/><rect x="2.2" y="2.2" width="19.3" height="7.6" rx="2" fill="#fff"/><path d="M24.6 4v4c.9-.3 1.5-1.1 1.5-2s-.6-1.7-1.5-2z" fill="#fff" fill-opacity=".5"/></svg></span></div><i class="ip-di"></i><i class="ip-hb"></i><i class="ip-gl"></i></div></div></div></div></div>
+<div class="m-mw"><div class="m-ip"><i class="m-ib m-b1"></i><i class="m-ib m-b2"></i><i class="m-ib m-b3"></i><i class="m-ib m-b4"></i><div class="m-ip-f"><div class="m-ip-bz"><div class="m-ip-sc"><div class="m-sc m-on" data-f="log"><div class="m-seg m-notif" style="background:rgb(11,12,17);margin-top:0px"><img decoding="async" src="img/hy-0544a9049e.jpg" alt="Level Watch alert"></div><div class="m-seg" style="background:rgb(12,14,18);margin-top:0px"><img decoding="async" src="img/hy-8940ec0d28.jpg" alt="Enter a Plan"></div><div class="m-seg" style="background:rgb(15,19,25);margin-top:0px"><img decoding="async" src="img/hy-0da658f017.jpg" alt="Key Levels"></div><div class="m-seg" style="background:rgb(14,15,19);margin-top:0px"><img decoding="async" src="img/hy-1092b673fe.jpg" alt="MH Meter"></div><div class="m-seg" style="background:rgb(15,19,25);margin-top:0px"><img decoding="async" src="img/hy-f91759119b.jpg" alt="Compounding"></div></div><div class="m-ip-st"><span>7:38</span><span class="m-r"><svg viewBox="0 0 18 12" fill="#fff"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg><svg viewBox="0 0 17 12" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M1.5 4.2a10 10 0 0 1 14 0"/><path d="M4 7a6.4 6.4 0 0 1 9 0"/><circle cx="8.5" cy="10" r="1.2" fill="#fff" stroke="none"/></svg><svg viewBox="0 0 27 12" fill="none"><rect x=".6" y=".6" width="22.5" height="10.8" rx="3.2" stroke="#fff" stroke-opacity=".5"/><rect x="2.2" y="2.2" width="19.3" height="7.6" rx="2" fill="#fff"/><path d="M24.6 4v4c.9-.3 1.5-1.1 1.5-2s-.6-1.7-1.5-2z" fill="#fff" fill-opacity=".5"/></svg></span></div><i class="m-ip-di"></i><i class="m-ip-hb"></i><i class="m-ip-gl"></i></div></div></div></div></div>
 </article>
+</div></div></div><button class="m-acb m-pulse2" type="button" aria-expanded="false" data-a="CC2"><span>The part most traders skip</span><i></i></button><div class="m-accbody" id="CC2" hidden><section class="m-sec"><div class="m-w"><h2>The part most traders skip</h2><p class="m-lede"></p>
+<div class="m-duo">
+<div class="m-wl m-win"><div class="m-wi"><svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 34l12-12 8 8 12-14"/><path d="M30 16h10v10"/></svg></div><p>After a win, adrenaline is high and you want to keep winning.</p><p class="m-rk">After a win, you are risking the profit you just made.</p></div>
+<div class="m-wl m-loss"><div class="m-wi"><svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 14l12 12 8-8 12 14"/><path d="M30 32h10V22"/></svg></div><p>After a loss, you want to make it back.</p><p class="m-rk">After a loss, you are risking more money with no profit behind it.</p></div>
 </div>
+<div class="m-merge"><i></i><p>In both cases, this can lead to overtrading.</p><i></i></div>
+<div class="m-rest"><div class="m-cal"><svg viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="12" width="48" height="44" rx="8"/><path d="M8 25h48M20 6v10M44 6v10"/><rect x="16" y="33" width="9" height="9" rx="2" fill="currentColor"/><rect x="28" y="33" width="9" height="9" rx="2" fill="currentColor" opacity=".6"/><rect x="40" y="33" width="9" height="9" rx="2" fill="currentColor" opacity=".3"/></svg></div><p>Taking one to three days off after a loss streak or a big winning day gives you a clear view of the market. <mark>After years of trial and error, I found that this is what leads to consistency.</mark></p></div>
+<div class="m-sys"><h3>This is the system I follow.</h3>
+<div class="m-s1"><div class="m-ic"><svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="9" width="36" height="30" rx="5"/><circle cx="24" cy="24" r="8"/><path d="M24 18v12M18 24h12"/><path d="M12 39v4M36 39v4"/></svg></div><div class="m-n">1</div><p>Move a set percentage of each profit into a savings account.</p><em>(This is the most important step. On the days you are tempted to go heavy, you cannot do that with money that is not in your account.)</em></div>
+<div class="m-flow"><div class="m-arr"></div></div>
+<div class="m-s2"><div class="m-mini"><div class="m-ic"><svg viewBox="0 0 48 48" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="6" width="28" height="36" rx="4"/><path d="M17 17h14M17 25h14M17 33h8"/></svg></div><div class="m-n">2</div><p>Log the trade.</p></div>
+<div class="m-mini"><div class="m-ic"><svg viewBox="0 0 48 48" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="25" r="16"/><path d="M24 15v10l7 4"/><path d="M19 5h10"/></svg></div><div class="m-n">3</div><p>After a loss streak or a big winning day, wait one to three days.</p><em>(Let your adrenaline settle. Use this time to find the next setup that meets your criteria.)</em><div class="m-days"><i></i><i></i><i></i></div></div>
+<div class="m-mini"><div class="m-ic"><svg viewBox="0 0 48 48" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M38 20a15 15 0 0 0-27-5M10 28a15 15 0 0 0 27 5"/><path d="M11 6v9h9M37 42v-9h-9"/></svg></div><div class="m-n">4</div><p>Repeat.</p></div></div>
+<div class="m-s5"><svg viewBox="0 0 300 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 L30 20 L55 44 L85 14 L115 38 L150 10 L180 42 L215 18 L245 40 L300 26" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></svg><p>If you never withdraw your profit, you are not making money. You are watching it fluctuate inside your account.</p></div>
 </div>
-</div>
-</section>
-
-</div></div><div class="mrow"><button class="mbtn" type="button" aria-expanded="false" aria-controls="m2"><span>The part most traders skip</span></button><div class="mpanel" id="m2" hidden><section class="rule" id="rule"><div class="rule-in"><h2>The part most traders skip</h2><p>After a win, adrenaline is high and you want to keep winning. After a loss, you want to make it back. In both cases, this can lead to overtrading.</p><p>After a win, you are risking the profit you just made. After a loss, you are risking more money with no profit behind it.</p><p>Taking one to three days off after a loss streak or a big winning day gives you a clear view of the market. After years of trial and error, I found that this is what leads to consistency.</p><p class="lead">This is the system I follow.</p><ol class="steps"><li>Move a set percentage of each profit into a savings account.<em class="key">(This is the most important step. On the days you are tempted to go heavy, you cannot do that with money that is not in your account.)</em></li><li>Log the trade.</li><li>After a loss streak or a big winning day, wait one to three days.<em class="key soft">(Let your adrenaline settle. Use this time to find the next setup that meets your criteria.)</em></li><li>Repeat.</li><li>If you never withdraw your profit, you are not making money. You are watching it fluctuate inside your account.</li></ol><p class="rule-end">This is my method and not financial advice. The full system is in the education channel.</p></div></section></div></div><div class="mrow"><button class="mbtn" type="button" aria-expanded="false" aria-controls="m3"><span>What traders are saying</span></button><div class="mpanel" id="m3" hidden><section class="say">
-<div class="say-in rv">
-<h2>What traders are saying</h2>
-<div class="ip say-ip"><i class="ib b1"></i><i class="ib b2"></i><i class="ib b3"></i><i class="ib b4"></i><div class="ip-f"><div class="ip-bz"><div class="ip-sc"><div class="sc on" data-f="say"><div class="seg" style="background:rgb(26,24,30);margin-top:0px"><img loading="lazy" decoding="async" src="img/p-9fb81ee879.webp" alt="Members talking in the server"></div></div><div class="ip-st"><span>7:38</span><span class="r"><svg viewBox="0 0 18 12" fill="#fff"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg><svg viewBox="0 0 17 12" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M1.5 4.2a10 10 0 0 1 14 0"/><path d="M4 7a6.4 6.4 0 0 1 9 0"/><circle cx="8.5" cy="10" r="1.2" fill="#fff" stroke="none"/></svg><svg viewBox="0 0 27 12" fill="none"><rect x=".6" y=".6" width="22.5" height="10.8" rx="3.2" stroke="#fff" stroke-opacity=".5"/><rect x="2.2" y="2.2" width="19.3" height="7.6" rx="2" fill="#fff"/><path d="M24.6 4v4c.9-.3 1.5-1.1 1.5-2s-.6-1.7-1.5-2z" fill="#fff" fill-opacity=".5"/></svg></span></div><i class="ip-di"></i><i class="ip-hb"></i><i class="ip-gl"></i></div></div></div></div>
-<div class="sb"><a href="https://www.stocktwits.com/RicoElite" target="_blank" rel="noopener noreferrer"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="gd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F8CF4E"/><stop offset="1" stop-color="#E3A311"/></linearGradient></defs><circle cx="12" cy="12" r="11" fill="url(#gd)"/><path d="M7 12.4l3.2 3.2L17 8.8" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Verified on Stocktwits</span></a><p>Posting levels publicly since 2020. Look for the yellow verified badge on my profile.</p></div>
-</div>
-</section>
-
-</div></div><div class="mrow"><button class="mbtn" type="button" aria-expanded="false" aria-controls="m4"><span>Frequently asked questions</span></button><div class="mpanel" id="m4" hidden><section class="faq" id="faq"><div class="faq-in rv"><h2>Frequently asked questions</h2><div class="qs"><div class="qa"><button class="q" type="button" aria-expanded="false"><span>Do you send buy and sell alerts?</span><i class="pl"></i></button><div class="an"><div class="an-in"><p>No, we do not offer buy and sell alerts.</p></div></div></div><div class="qa"><button class="q" type="button" aria-expanded="false"><span>Will this make me profitable?</span><i class="pl"></i></button><div class="an"><div class="an-in"><p>No one can promise profits, and I won&#39;t. What I provide is the structure that helped me trade with more consistency: a plan every morning, live updates at the levels, and help with your trades. The system I follow is in the education channel. Trading involves risk, and this is not financial advice.</p></div></div></div><div class="qa"><button class="q" type="button" aria-expanded="false"><span>How do I pay?</span><i class="pl"></i></button><div class="an"><div class="an-in"><p>You can pay with Cash App or PayPal. Enter your Discord username,<span class="chp"> choose a plan,</span> tap Pay now, and pick Cash App or PayPal. Your page then shows Waiting for confirmation until your payment is confirmed.</p></div></div></div><div class="qa"><button class="q" type="button" aria-expanded="false"><span>I'm new to trading. Can I follow along?</span><i class="pl"></i></button><div class="an"><div class="an-in"><p>We welcome traders of all levels of experience.</p></div></div></div><div class="qa"><button class="q" type="button" aria-expanded="false"><span>How soon do I get access?</span><i class="pl"></i></button><div class="an"><div class="an-in"><p>An invite is sent as soon as your payment is confirmed. You must join with the same Discord account you entered, within 24 hours of receiving the invite. Full access starts once you join.</p></div></div></div><div class="qa"><button class="q" type="button" aria-expanded="false"><span>How do I cancel?</span><i class="pl"></i></button><div class="an"><div class="an-in"><p>Reach out to me by DM.</p></div></div></div><div class="qa"><button class="q" type="button" aria-expanded="false"><span>How do I renew?</span><i class="pl"></i></button><div class="an"><div class="an-in"><p>Three days before your plan ends, the bot sends you a DM with a link to pay again. Two days after your plan ends, Full Access is removed if you have not paid again.</p></div></div></div><div class="qa"><button class="q" type="button" aria-expanded="false"><span>Do you offer refunds?</span><i class="pl"></i></button><div class="an"><div class="an-in"><p>All sales are final. Access is digital and given as soon as your payment is confirmed, so we do not offer refunds. Please read this page fully before you pay.</p></div></div></div><div class="qa"><button class="q" type="button" aria-expanded="false"><span>Do I need a Discord account?</span><i class="pl"></i></button><div class="an"><div class="an-in"><p>Yes. You must have a Discord account to join. Discord is free on iPhone, Android, and desktop.</p></div></div></div><div class="qa"><button class="q" type="button" aria-expanded="false"><span>Who do I contact if something goes wrong?</span><i class="pl"></i></button><div class="an"><div class="an-in"><p>Use the chat on this page, or DM me in the server.</p></div></div></div></div></div></section>
-
-</div></div></section><section class="again"><div class="again-in"><button class="pay" type="button" onclick="var f=document.getElementById('formView');if(f)f.scrollIntoView({behavior:'smooth',block:'start'})">Join now</button></div></section><footer class="fine">
-<div class="fine-in">
-<div class="t">Disclaimer</div>
+<p class="m-end">This is my method and not financial advice. The full system is in the education channel.</p>
+</div></section></div><button class="m-acb" type="button" aria-expanded="false" data-a="CC3"><span>What traders are saying</span><i></i></button><div class="m-accbody" id="CC3" hidden><div class="m-saybox"><div class="m-inside2"><div class="m-mw"><div class="m-ip"><i class="m-ib m-b1"></i><i class="m-ib m-b2"></i><i class="m-ib m-b3"></i><i class="m-ib m-b4"></i><div class="m-ip-f"><div class="m-ip-bz"><div class="m-ip-sc"><div class="m-sc m-on" data-f="say"><div class="m-seg" style="background:rgb(26,24,30);margin-top:0px"><img src="img/hy-941100d094.jpg" alt="Members talking in the server"></div></div><div class="m-ip-st"><span>7:38</span><span class="m-r"><svg viewBox="0 0 18 12" fill="#fff"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg><svg viewBox="0 0 17 12" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M1.5 4.2a10 10 0 0 1 14 0"/><path d="M4 7a6.4 6.4 0 0 1 9 0"/><circle cx="8.5" cy="10" r="1.2" fill="#fff" stroke="none"/></svg><svg viewBox="0 0 27 12" fill="none"><rect x=".6" y=".6" width="22.5" height="10.8" rx="3.2" stroke="#fff" stroke-opacity=".5"/><rect x="2.2" y="2.2" width="19.3" height="7.6" rx="2" fill="#fff"/><path d="M24.6 4v4c.9-.3 1.5-1.1 1.5-2s-.6-1.7-1.5-2z" fill="#fff" fill-opacity=".5"/></svg></span></div><i class="m-ip-di"></i><i class="m-ip-hb"></i><i class="m-ip-gl"></i></div></div></div></div>
+</div></div><div class="m-vr"><a href="https://www.stocktwits.com/RicoElite" target="_blank" rel="noopener">Verified on Stocktwits</a><p>Posting levels publicly since 2020. Look for the yellow verified badge on my profile.</p></div></div></div><button class="m-acb" type="button" aria-expanded="false" data-a="CC4"><span>Frequently asked questions</span><i></i></button><div class="m-accbody" id="CC4" hidden><div class="m-faq"><details><summary>Do you send buy and sell alerts?</summary><p>No, we do not offer buy and sell alerts.</p></details><details><summary>Will this make me profitable?</summary><p>No one can promise profits, and I won&#39;t. What I provide is the structure that helped me trade with more consistency: a plan every morning, live updates at the levels, and help with your trades. The system I follow is in the education channel. Trading involves risk, and this is not financial advice.</p></details><details><summary>How do I pay?</summary><p>You can pay with Cash App or PayPal. Enter your Discord username,<span class="chp"> choose a plan,</span> tap Pay now, and pick Cash App or PayPal. Your page then shows Waiting for confirmation until your payment is confirmed.</p></details><details><summary>I'm new to trading. Can I follow along?</summary><p>We welcome traders of all levels of experience.</p></details><details><summary>How soon do I get access?</summary><p>An invite is sent as soon as your payment is confirmed. You must join with the same Discord account you entered, within 24 hours of receiving the invite. Full access starts once you join.</p></details><details><summary>How do I cancel?</summary><p>Reach out to me by DM.</p></details><details><summary>How do I renew?</summary><p>Three days before your plan ends, the bot sends you a DM with a link to pay again. Two days after your plan ends, Full Access is removed if you have not paid again.</p></details><details><summary>Do you offer refunds?</summary><p>All sales are final. Access is digital and given as soon as your payment is confirmed, so we do not offer refunds. Please read this page fully before you pay.</p></details><details><summary>Do I need a Discord account?</summary><p>Yes. You must have a Discord account to join. Discord is free on iPhone, Android, and desktop.</p></details><details><summary>Who do I contact if something goes wrong?</summary><p>Use the chat on this page, or DM me in the server.</p></details></div></div></div></section><section class="m-fin"><div class="m-w"><a class="m-btn" href="#cvbox">Get Full Access</a></div></section><footer><div class="m-w"><div class="m-t">Disclaimer</div>
 <p>Fam &amp; Friends Trading is for educational and informational purposes only. Nothing on this page, in our Discord server, or in any content we share is financial, investment, legal, or tax advice. Nothing here is a recommendation or an offer to buy or sell any security or other financial product. We are not registered investment advisors or broker-dealers.</p>
 <p>Trading stocks, options, futures, and other financial products involves substantial risk, and you can lose some or all of your money. Past performance does not guarantee future results. Any examples, charts, or price levels we share are for illustration and education only.</p>
 <p>You are solely responsible for your own trading decisions, and you should talk to a licensed financial professional before you trade. Fam &amp; Friends Trading and its members are not responsible for any losses or damages that result from using this information. By paying for membership, you agree to these terms.</p>
-<a class="tlink" id="termsLink" href="#terms">Terms</a>
-</div>
-</footer>
+<a class="m-tl" id="termsLink" href="#terms">Terms</a></div></footer><div class="m-pbar" id="pb" hidden><div><b id="pbAmt">$250</b><small id="pbSm">one time</small></div><button class="m-btn" id="pbBtn" type="button">Pay now</button></div></div>
 <div class="tp" id="tp" role="dialog" aria-modal="true" aria-label="Terms" hidden><div class="tp-top"><h2>Terms</h2><button class="tp-x" id="tpx" type="button" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div><div class="tp-in"><section class="tt"><h3>How do I pay?</h3><p>You can pay with Cash App or PayPal. Enter your Discord username,<span class="chp"> choose a plan,</span> tap Pay now, and pick Cash App or PayPal. Your page then shows Waiting for confirmation until your payment is confirmed.</p></section><section class="tt"><h3>How soon do I get access?</h3><p>An invite is sent as soon as your payment is confirmed. You must join with the same Discord account you entered, within 24 hours of receiving the invite. Full access starts once you join.</p></section><section class="tt"><h3>How do I cancel?</h3><p>Reach out to me by DM.</p></section><section class="tt"><h3>How do I renew?</h3><p>Three days before your plan ends, the bot sends you a DM with a link to pay again. Two days after your plan ends, Full Access is removed if you have not paid again.</p></section><section class="tt"><h3>Do you offer refunds?</h3><p>All sales are final. Access is digital and given as soon as your payment is confirmed, so we do not offer refunds. Please read this page fully before you pay.</p></section></div></div>
-<div class="pb" id="pb" hidden><button id="pbBtn" type="button">Pay now</button></div>
-
 
 <script src="config.js"></script>
 <script>
@@ -1120,6 +1594,9 @@ html.tB .mbtn.hot{border-color:#9AF5CB}
     $('status').textContent = text;
     $('status').style.color = color;
     nameEl.style.borderColor = border;
+    $('status').toggleAttribute('data-bad', color === '#9B1C1C');
+    nameEl.toggleAttribute('data-bad', color === '#9B1C1C');
+    nameEl.toggleAttribute('data-ok', border === '#3AA676');
   }
 
   function render() {
@@ -1158,7 +1635,7 @@ html.tB .mbtn.hot{border-color:#9AF5CB}
     $('priceBox').hidden = sale;
     $('deal').hidden = !sale;
     [].forEach.call(document.querySelectorAll('.chp'), function (e) { e.hidden = sale; });
-    $('payLabel').textContent = (testKey && testOn) ? 'Send test application' : (sale ? 'Pay $250 now' : 'Pay now');
+    $('payLabel').textContent = (testKey && testOn) ? 'Send test application' : 'Pay now';
     paintPlan();
   }
   function reveal() { $('buy').style.visibility = 'visible'; }
@@ -1579,7 +2056,7 @@ document.addEventListener('click',top);
 <script>
 (function(){
 var fv=document.getElementById('formView'),sv=document.getElementById('statusView'),pb=document.getElementById('pb'),btn=document.getElementById('pbBtn');
-var formSeen=true,footSeen=false,ft=document.querySelector('.fine');
+var formSeen=true,footSeen=false,ft=null;
 function upd(){var on=!formSeen&&!footSeen&&sv&&sv.hidden;pb.classList.toggle('on',on);document.body.classList.toggle('pbon',on);}
 if('IntersectionObserver' in window&&fv){new IntersectionObserver(function(es){formSeen=es[0].isIntersecting||es[0].boundingClientRect.top>0;upd();}).observe(fv);}
 if('IntersectionObserver' in window&&ft){new IntersectionObserver(function(es){footSeen=es[0].isIntersecting;upd();}).observe(ft);}
@@ -1690,5 +2167,31 @@ if(b)b.addEventListener('click',function(){var o=l.classList.toggle('open');b.se
  if(!o){[].slice.call(p.querySelectorAll('.rv')).forEach(function(e){e.classList.add('in')});window.dispatchEvent(new Event('resize'))}
 })});
 })();
-</script></body>
+</script>
+<script>
+(function(){
+var cv=document.getElementById('cv');if(!cv)return;
+function $$(s){return [].slice.call(cv.querySelectorAll(s))}
+$$('.m-acb').forEach(function(b){b.onclick=function(){var o=b.getAttribute('aria-expanded')!=='true';b.setAttribute('aria-expanded',o);document.getElementById(b.dataset.a).hidden=!o;if(o)window.dispatchEvent(new Event('resize'))}});
+$$('.m-tb').forEach(function(t){t.onclick=function(){$$('.m-tb').forEach(function(x){x.classList.toggle('m-on',x===t)});$$('.m-pn').forEach(function(x){x.classList.toggle('m-on',x.id===t.dataset.p)})}});
+var lb=document.createElement('div');lb.className='m-lb';lb.innerHTML='<img alt="">';cv.appendChild(lb);
+lb.onclick=function(){lb.classList.remove('m-on')};
+$$('img.m-zi').forEach(function(i){i.onclick=function(){lb.firstChild.src=i.src;lb.classList.add('m-on')}});
+$$('.m-hbtn').forEach(function(b){b.onclick=function(){var f=b.parentNode.querySelector('.m-hfull'),o=f.hidden;f.hidden=!o;b.setAttribute('aria-expanded',o);b.textContent=o?'Hide the full guide':'Read the full guide'}});
+var tp=document.getElementById('mqT');
+if(tp){var F=[].slice.call(tp.content.querySelectorAll('figure'));
+ var sh=document.getElementById('msheet'),si=sh.querySelector('.m-msin');
+ function open(i){si.innerHTML='';si.appendChild(F[i].cloneNode(true));[].forEach.call(si.querySelectorAll('img[loading]'),function(m){m.removeAttribute('loading')});sh.hidden=false;sh.scrollTop=0}
+ sh.querySelector('.m-mx').onclick=function(){sh.hidden=true};
+ sh.addEventListener('click',function(e){if(e.target===sh)sh.hidden=true});
+ $$('.m-pt').forEach(function(b){b.onclick=function(){open(+b.dataset.i)}});}
+// pay bar amount follows the live price
+function amt(){var d=document.getElementById('deal'),p=document.getElementById('priceText'),a=document.getElementById('pbAmt'),s=document.getElementById('pbSm');if(!a)return;
+ if(d&&!d.hidden){a.textContent='$250';s.textContent='one time';return}
+ var t=(p&&p.textContent||'').trim(),m=t.match(/^(\$[\d,]+)\s*(.*)$/);if(m){a.textContent=m[1];s.textContent=m[2]}}
+amt();if(window.MutationObserver){var mo=new MutationObserver(amt);['deal','priceText'].forEach(function(id){var e=document.getElementById(id);if(e)mo.observe(e,{attributes:true,childList:true,characterData:true,subtree:true})})}
+})();
+
+</script>
+</body>
 </html>
