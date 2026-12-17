@@ -1301,59 +1301,14 @@ html:not(.tB) #cv{--c0:#eef8f4;--c1:#e5f3ed;--c2:#dcefe7;--c3:#c5e2d5;--c4:#0a16
 @media (prefers-reduced-motion:reduce){:where(#cv) .m-acb.m-pulse2{animation:none}}
 #cv .m-sec.m-how{padding-bottom:56px!important}
 :where(#cv) .m-acb.m-pulse2{border-width:2px}
-/* live form, styled in the mockup's look (colors come from the mockup variables) */
-#cv .m-jb #formView,#cv .m-jb #statusView{width:100%;padding:0!important;gap:16px;display:grid;text-align:center}
-#cv .m-jb #statusView[hidden],#cv .m-jb #sWaiting[hidden],#cv .m-jb #sApproved[hidden],#cv .m-jb #sDenied[hidden]{display:none}
-#cv .m-jb #who{display:grid;gap:8px}
-#cv .m-jb .cap{font-size:13px!important;font-weight:400!important;letter-spacing:.1em!important;text-transform:uppercase!important;color:var(--mut)!important}
-#cv .m-jb #name{width:100%;min-height:0;background:var(--bg)!important;border:1px solid var(--line)!important;border-radius:14px!important;box-shadow:none!important;color:var(--fg)!important;font:inherit!important;font-weight:400!important;padding:16px!important;text-align:center}
-#cv .m-jb #name[data-ok]{border-color:var(--ac2)!important}
-#cv .m-jb #name[data-bad]{border-color:#ff8d7a!important}
-#cv .m-jb #name::placeholder{color:var(--mut)!important;opacity:.7}
-#cv .m-jb #status{min-height:0;font-size:14px!important;font-weight:400!important;color:var(--mut)!important}
-#cv .m-jb #status[data-bad]{color:#ff8d7a!important}
-#cv .m-jb #buy{display:grid;gap:16px;width:100%;padding:0!important}
-#cv .m-jb .or{display:flex;align-items:center;gap:12px;color:var(--mut)!important;font-size:14px!important}
-#cv .m-jb .or i{flex:1;height:1px;background:var(--line)!important}
-#cv .m-jb .outline,#cv .m-jb #cash,#cv .m-jb #paypal,#cv .m-jb .cta.ghost{border:1px solid var(--ac2)!important;background:var(--c15)!important;color:var(--fg)!important;font:700 17px -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif!important;border-radius:16px!important;padding:17px!important;min-height:0;cursor:pointer;width:100%;box-shadow:none!important}
-#cv .m-jb .linkbtn{color:var(--ac)!important;font:inherit!important;font-size:14px!important;text-decoration:underline;background:none!important;border:0!important;padding:6px!important;min-height:0;cursor:pointer}
-#cv .m-jb .toggle{display:flex;gap:4px;padding:4px!important;background:var(--bg)!important;border:1px solid var(--line)!important;border-radius:999px!important;width:100%}
-#cv .m-jb .toggle button{flex:1;min-height:44px;border:0!important;border-radius:999px!important;background:transparent!important;color:var(--mut)!important;font:700 16px -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif!important;display:flex;align-items:center;justify-content:center;gap:8px;cursor:pointer}
-#cv .m-jb .toggle button[aria-pressed=true]{background:linear-gradient(180deg,var(--c9),var(--c10))!important;color:var(--ink)!important}
-#cv .m-jb .toggle .save{white-space:nowrap;background:transparent!important;color:inherit!important;font-size:13px!important;padding:0!important;border-radius:0!important}
-#cv .m-jb .price{display:grid;gap:2px;text-align:center}
-#cv .m-jb .price .line{display:flex;align-items:baseline;justify-content:center;gap:8px;color:var(--fg)!important;font-size:26px!important;font-weight:700!important}
-#cv .m-jb .price .line s{color:var(--mut)!important;font-size:18px!important;font-weight:400!important}
-#cv .m-jb .price .saving{color:var(--ac)!important;font-size:15px!important}
-#cv .m-jb .deal{background:none!important;border:0!important;box-shadow:none!important;border-radius:0!important;padding:0!important;text-align:center;display:block;width:100%}
-#cv .m-jb .deal .lab{font-size:13px!important;letter-spacing:.12em!important;text-transform:uppercase!important;color:var(--mut)!important}
-#cv .m-jb .deal .amt{display:block;margin-top:0}
-#cv .m-jb .deal .amt b{font-size:56px!important;font-weight:700!important;letter-spacing:-.03em!important;margin-right:8px;color:var(--fg)!important}
-#cv .m-jb .deal .amt span{font-size:inherit!important;color:var(--mut)!important}
-#cv .m-jb .deal .sm{color:var(--ac)!important;font-size:15px!important;margin-top:2px}
-#cv .m-jb #pay{width:100%;min-height:0;display:inline-flex;align-items:center;justify-content:center;gap:0;border:0!important;border-radius:999px!important;background:linear-gradient(180deg,var(--c9),var(--c10))!important;color:var(--ink)!important;font:700 18px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif!important;letter-spacing:0!important;padding:19px 34px!important;cursor:pointer;box-shadow:0 10px 30px -8px var(--c11)!important}
-#cv .m-jb #pay #chev{display:none}
-#cv .m-jb #menu{display:block;background:none!important;border:0!important;box-shadow:none!important;padding:0!important}
-#cv .m-jb #menu[hidden]{display:none}
-#cv .m-jb #menu .pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-#cv .m-jb #payNote{margin-top:10px;font-size:14px!important;color:var(--mut)!important}
-#cv .m-jb #cue{display:none!important}
-#cv .m-jb .card{background:none!important;border:0!important;box-shadow:none!important;padding:0!important;display:grid;gap:16px;text-align:center}
-#cv .m-jb .card h2{font-size:24px!important;font-weight:700!important;color:var(--fg)!important;margin:0}
-#cv .m-jb .card h2.big{font-size:24px!important}
-#cv .m-jb .card p{color:var(--mut)!important;font-size:17px!important}
-#cv .m-jb .dots{display:flex;gap:8px;justify-content:center}
-#cv .m-jb .dots span{width:10px;height:10px;border-radius:50%!important;background:var(--ac)!important;animation:m-b 1s infinite}
-#cv .m-jb .dots span:nth-child(2){animation-delay:.15s}
-#cv .m-jb .dots span:nth-child(3){animation-delay:.3s}
-#cv .m-jb .tick{width:56px;height:56px;border-radius:50%!important;background:var(--ac)!important;color:var(--ink)!important;display:grid;place-items:center;margin:0 auto}
-#cv .m-jb .cta:not(.ghost){display:inline-flex;align-items:center;justify-content:center;width:100%;border:0!important;border-radius:999px!important;background:linear-gradient(180deg,var(--c9),var(--c10))!important;color:var(--ink)!important;font:700 18px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif!important;padding:19px 34px!important;text-decoration:none;box-shadow:0 10px 30px -8px var(--c11)!important}
 #cv .test-banner{margin:0 auto 14px;max-width:480px}
 #cv #pb.m-pbar{display:flex!important;visibility:hidden}
 #cv #pb.m-pbar.on{visibility:visible}
 #cv .m-pbar #pbBtn{margin-left:auto;display:inline-flex;align-items:center;justify-content:center;border:0!important;border-radius:999px!important;background:linear-gradient(180deg,var(--c9),var(--c10))!important;color:var(--ink)!important;font:700 18px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif!important;padding:15px 28px!important;cursor:pointer;box-shadow:0 10px 30px -8px var(--c11)!important;width:auto;min-height:0}
-#cv .m-fin .m-btn,#cv .m-top .m-btn{text-decoration:none}
-#cv a.m-tl{color:var(--mut)!important;text-decoration:underline;font-size:13px!important;display:inline-block;margin-top:10px}
+#cv .m-jb{font-family:"Hanken Grotesk", system-ui, -apple-system, sans-serif;font-size:16px;line-height:normal}
+html:not(.tB) #cv .m-jb{color:rgb(20,96,63)}
+html.tB:not(.tG) #cv .m-jb{color:rgb(244,246,250)}
+html.tB.tG #cv .m-jb{color:rgb(233,245,238)}
 
 #cv{position:relative}
 
